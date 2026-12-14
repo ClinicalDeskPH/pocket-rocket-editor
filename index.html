@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#1d1c1a" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Pocket Rocket">
+<meta name="apple-mobile-web-app-title" content="PR Editor">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 
 
@@ -456,7 +456,17 @@ mark{background:var(--mark);color:inherit;padding:0 2px;border-radius:3px}
 #editTopic .reset{margin-right:auto;color:var(--danger)}
 #editTopic .reset:disabled{display:none}
 @media(max-width:500px){#editTopic .ef{padding:10px 6px;gap:5px}#editTopic button{font-size:13px;padding:9px 6px}}
-</style></head>
+</style><link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" href="./icons/icon-192.png">
+<style>
+#pwaTools{margin:0 0 12px;font-size:14px}
+#pwaTools>div{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#pwaTools [hidden]{display:none}
+#installHelp:not([open]){display:none}
+#installHelp{padding:12px;border-radius:12px;background:var(--surface);margin-top:8px}
+</style>
+</head>
 <body>
 <header class="top"><div class="top-in">
   <a class="brand" href="#home"><span class="bfull">Moonlighter's </span>Pocket Rocket<small id="countTag"></small></a>
@@ -466,7 +476,11 @@ mark{background:var(--mark);color:inherit;padding:0 2px;border-radius:3px}
 <dialog id="dispDlg" aria-labelledby="dispTtl"><div class="dhd"><h2 id="dispTtl">Display settings</h2><button type="button" class="btn" id="dispClose">Close</button></div><fieldset class="seg"><legend>Appearance</legend><div class="segw"><label><input type="radio" name="dt" value=""><span>System</span></label><label><input type="radio" name="dt" value="light"><span>Light</span></label><label><input type="radio" name="dt" value="dark"><span>Dark</span></label></div></fieldset><fieldset class="seg"><legend>Text size</legend><div class="segw"><label><input type="radio" name="ds" value="s"><span>Small</span></label><label><input type="radio" name="ds" value=""><span>Default</span></label><label><input type="radio" name="ds" value="l"><span>Large</span></label><label><input type="radio" name="ds" value="xl"><span>Extra large</span></label></div></fieldset><p class="dsample" aria-hidden="true">Sample text: weight 12.5 kg · 5 mL</p><fieldset class="seg"><legend>Spacing</legend><div class="segw"><label><input type="radio" name="dd" value=""><span>Comfortable</span></label><label><input type="radio" name="dd" value="compact"><span>Compact</span></label></div></fieldset><p class="hint">Spacing changes gaps only. Buttons stay large enough to tap.</p><section class="offs" aria-labelledby="offTtl"><h3 id="offTtl">Offline copy</h3><p id="offSt" class="hint" aria-live="polite">Checking…</p></section><button type="button" class="btn" id="dispReset">Reset display</button><p class="hint">Reset changes only appearance, text size and spacing. Pins and other data stay.</p></dialog>
 <div class="wrap">
   <nav id="nav" aria-label="Topics"></nav><div id="navBack" hidden></div>
-  <div class="mcol"><div id="sres" hidden></div><main id="main"></main></div>
+  <div class="mcol"><div id="sres" hidden></div><div class="noprint" id="pwaTools"><div><strong id="pwaStatus" role="status">Preparing offline copy…</strong><button class="btn" id="installEditor" aria-controls="installHelp">Install app</button></div>
+<details id="installHelp"><summary>Install Pocket Rocket Editor</summary>
+<p><b>iPhone or iPad</b> · In Safari, tap Share → Add to Home Screen → Add. Turn on Open as Web App if offered.</p>
+<p><b>Mac</b> · In Safari use File → Add to Dock. In Chrome or Android use the browser menu → Install app.</p>
+<p>Open the installed app online first and wait for <b>Ready offline</b>. Edits stay in this browser or app. Download an edited copy for backup.</p></details></div><main id="main"></main></div>
 </div>
 
 <script id="personalData" type="application/json">{"version":"direct1","start":"ich","changes":{}}</script>
@@ -1158,20 +1172,15 @@ function ctxOf(s){const id=(location.hash||"").slice(1).split("/")[0];const c=C.
 /* Alpha 5.8.2: under the tab show only what the tab name does not say (e.g. OPD — low risk → "Low risk") */
 function tq(x){const t=x.t||"",k=x.k||"";if(t===k)return "";let q=t.indexOf(k)===0?t.slice(k.length).replace(/^\s*[—–-]\s*/,""):t;if(!q)return "";return '<p class="hint tq">'+esc(q.charAt(0).toUpperCase()+q.slice(1))+'</p>'}
 /* Alpha 5.8.2: offline status. Reads the saved copy from the browser cache: which version it holds and whether every file was saved. */
-const PR_ASSETS=["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png", "./icons/favicon-32.png", "./icons/icon.svg"]; /* set by pwa/make_pwa.py to the service worker's file list */
 async function offState(){
-  if(location.protocol==="file:"||!("caches" in window)||!("serviceWorker" in navigator))return {ok:false,t:"Not available here. Open the web link (https) with internet once to save an offline copy."};
-  const ks=(await caches.keys()).filter(k=>k.indexOf("pr-")===0);
-  if(!ks.length)return {ok:false,t:"Not saved yet. Keep the app open with internet for a few seconds, then check again."};
-  const A=PR_ASSETS||["./index.html"],abs=u=>new URL(u,location.href).href;let best=null;
-  for(const k of ks){const c=await caches.open(k);let n=0;for(const u of A){if(await c.match(abs(u),{ignoreSearch:true}))n++}
-    let v="";try{const r=await c.match(abs("./index.html"));if(r){const m=(await r.text()).match(/const VER="([^"]+)"/);if(m)v=m[1]}}catch(e){}
-    const x={n:n,all:A.length,v:v};if(!best||(x.v===VER&&best.v!==VER)||(x.v===best.v&&x.n>best.n))best=x}
-  const done=best.n===best.all;
-  let t=(best.v?"Saved version: "+best.v+". ":"Saved version: unknown. ")+(done?"Save complete ("+best.n+" of "+best.all+" files). Works with no signal.":"Save NOT complete ("+best.n+" of "+best.all+" files). Open with internet and wait, then check again.");
-  if(best.v&&best.v!==VER)t+=" This screen is "+VER+": tap Update now when the banner shows.";
-  if(!navigator.serviceWorker.controller)t+=" Close and reopen the app once to use the saved copy.";
-  return {ok:done&&best.v===VER,t:t}}
+ if(location.protocol==='file:')return {ok:true,t:'Local HTML copy. External links require internet.'};
+ if(!('caches' in window)||!navigator.serviceWorker)return {ok:false,t:'Offline storage unavailable'};
+ const scope=new URL('./',location.href).href,cacheName='pocket-rocket-editor:'+scope+':1';
+ const paths=['index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png'];
+ if(!navigator.serviceWorker.controller||navigator.serviceWorker.controller.scriptURL!==scope+'sw.js')return {ok:false,t:'Offline copy pending · Stay online'};
+ const hits=await Promise.all(paths.map(async p=>!!(await caches.match(scope+p,{cacheName}))));
+ return hits.every(Boolean)?{ok:true,t:'Ready offline. All six app files are saved. External links require internet.'}:{ok:false,t:'Offline copy incomplete · Reload online'};
+}
 function offStatus(){const el=$("#offSt");if(!el)return;el.textContent="Checking…";el.classList.remove("offok","offno");
   offState().then(s=>{el.textContent=s.t;el.classList.add(s.ok?"offok":"offno")}).catch(()=>{el.textContent="Could not read the offline copy in this browser.";el.classList.add("offno")})}
 function ctxSync(){["s-orders","s-peds"].forEach(id=>{const s=document.getElementById(id);if(!s)return;let bar=s.querySelector(".ctxbar");if(!bar){bar=document.createElement("div");bar.className="ctxbar noprint";bar.setAttribute("aria-hidden","true");const h=s.querySelector("h2");h.after(bar)}const t=ctxOf(s);bar.textContent=t;const b=s.querySelector(".copyo");if(b)b.textContent="Copy "+t.charAt(0).toLowerCase()+t.slice(1)})}
@@ -1181,5 +1190,36 @@ route();
 const setH=()=>{const t=$(".top");if(t)document.documentElement.style.setProperty("--hdr",t.offsetHeight+"px")};setH();window.addEventListener("resize",setH);
 if(!termsOK)showTerms(false);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&store.get(TERMS_KEY)!==today()&&!$("#terms")){termsOK=false;showTerms(false)}});
+</script>
+<script>
+(()=>{
+ const status=document.getElementById('pwaStatus'),install=document.getElementById('installEditor'),guide=document.getElementById('installHelp');
+ let promptEvent;
+ const standalone=()=>navigator.standalone||matchMedia('(display-mode: standalone)').matches;
+ install.hidden=standalone();
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e;install.hidden=standalone()});
+ window.addEventListener('appinstalled',()=>{install.hidden=guide.open=false;promptEvent=null});
+ install.onclick=async()=>{
+  if(!promptEvent){guide.open=!guide.open;return}
+  const e=promptEvent;promptEvent=null;await e.prompt();await e.userChoice
+ };
+ async function refresh(){
+  try{
+   const s=await offState();
+   status.textContent=s.ok?(navigator.onLine?'Ready offline':'Offline · Ready'):s.t;
+   status.style.color=s.ok?'var(--accent)':'var(--muted)';
+   offStatus()
+  }catch{status.textContent='Offline storage unavailable'}
+ }
+ if(!('serviceWorker' in navigator)||!isSecureContext){status.textContent='Offline installation unavailable';return}
+ navigator.serviceWorker.addEventListener('controllerchange',refresh);
+ for(const event of ['online','offline','pageshow'])window.addEventListener(event,refresh);
+ navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).then(reg=>{
+  const update=()=>{if(reg.waiting)status.textContent='Update ready · Close all editor windows and reopen.'};
+  update();reg.addEventListener('updatefound',()=>reg.installing?.addEventListener('statechange',update));
+  navigator.serviceWorker.ready.then(refresh);
+  if(reg.installing){const worker=reg.installing;worker.addEventListener('statechange',()=>{if(worker.state==='redundant')refresh()})}
+ }).catch(()=>{status.textContent='Offline setup failed · Reload online'});
+})();
 </script>
 </body></html>
