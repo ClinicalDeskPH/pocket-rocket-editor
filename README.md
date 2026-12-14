@@ -30,3 +30,17 @@ The daily Holliday–Segar calculation and hourly 4–2–1 approximation are se
 ### Testing and clinical review
 
 Run `node calculator-tests.cjs` in this directory. Tests cover all 102 pediatric rows, all 19 infusion calculations and representative ward inputs. These are software tests. Independent clinical review of all underlying regimens remains pending. Verify each entry against current primary sources before clinical use.
+
+## Version 1.2 · Administrator upgrade
+
+The public reader accepts both the original format 1 content and format 2 publications. It remains read-only. Reopen online after closing older app windows to receive the new app shell. A format 2 publication requires reader 1.2 or later. An older reader may keep its last compatible copy.
+
+New diseases use existing specialty categories. Custom medication references are searchable in both Topics and the Drug Guide. A reference entry never adds a formula to the dose calculator.
+
+### Publishing and recovery
+
+- Open the private laptop publisher locally. Use Backups and import → Load JSON to carry forward an earlier export. Keep private HTML backups off GitHub.
+- Use Save draft for unfinished entries and Mark ready for the release set. Drafts, tokens and local history are excluded from content.json.
+- Use Preview to inspect a card. Review all copied information, references and clinical details before marking it ready. Duplicating a card with alternate orders uses only the main and first pediatric order sets.
+- Publish to GitHub compares the ready set with main. Confirm the reviewed changes and use a fine-grained token limited to this repository. The public site changes after Pages deploys.
+- History can load a previous local or GitHub content version into the ready set. This leaves private drafts in place. Publish separately to update the website. A restore is a new commit and does not rewrite Git history.
