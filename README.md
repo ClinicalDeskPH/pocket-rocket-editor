@@ -1,17 +1,13 @@
-# Pocket Rocket Editor
+# Pocket Rocket Reader
 
-Standalone noncommercial adaptation of [Moonlighter's Pocket Rocket](https://github.com/Zoltrak-web/pocket-rocket). Original clinical content under CC BY-NC-SA 4.0. See LICENSE.
+[Open the read-only app](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/). This independent, noncommercial adaptation uses [Moonlighter’s Pocket Rocket](https://github.com/Zoltrak-web/pocket-rocket) content and icons. Content licensed under CC BY-NC-SA 4.0. See LICENSE. Clinical information is unverified. Check it independently before use.
 
-Open index.html and select Edit topic. Save changes stores edits in the browser. Download edited copy exports a complete HTML file with the revisions. Changes do not automatically sync to GitHub.
+Install from Safari with Share → Add to Home Screen or use Install app in Chrome. Open online and wait for Ready offline. External websites need internet. Reopen online to load published updates. If an update arrives while using the app, select New edition to reload when convenient.
 
-The clinical content is unverified. Check orders and doses independently. Do not enter patient identifiers.
+Earlier local drafts remain separate from published content. Download previous local drafts from the original browser profile before clearing its storage.
 
-## Install for offline use
+## Publishing
 
-Open the published HTTPS site while online. On iPhone use Safari → Share → Add to Home Screen. On Android or desktop Chrome choose Install app. Open the installed app online and wait for Ready offline before disconnecting. Test by closing it, turning on airplane mode and reopening. External references require internet.
+Only GitHub users with repository write permissions can publish to main. Review and replace the root content.json with the complete set of revised topics. Commit only the JSON file. Never include patient information. The reader loads this file on startup and keeps a local copy for offline use. An empty changes object restores the original topics. Previous commits can be restored via GitHub.
 
-The editor keeps revisions locally. An installed app can have separate storage from the browser. Download an edited copy before clearing data or removing the app. GitHub does not receive local edits.
-
-## Releases
-
-Serve this directory from GitHub Pages. Keep the cache version in sw.js and offState in index.html in sync and increment both when shipping changes. Close all app windows and reopen to activate a pending update. App icons are from the original Pocket Rocket project.
+For app shell changes increment the cache version in sw.js and offState in index.html. Close all app windows and reopen to activate a waiting update.

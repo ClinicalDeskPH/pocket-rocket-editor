@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Pocket Rocket Editor",
-  "short_name": "PR Editor",
-  "description": "Personal editable ER and RHU reference. Verify clinical content before use.",
+  "name": "Pocket Rocket Reader",
+  "short_name": "PR Reader",
+  "description": "Read-only ER and RHU reference. Verify clinical content before use.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
