@@ -44,3 +44,9 @@ New diseases use existing specialty categories. Custom medication references are
 - Use Preview to inspect a card. Review all copied information, references and clinical details before marking it ready. Duplicating a card with alternate orders uses only the main and first pediatric order sets.
 - Publish to GitHub compares the ready set with main. Confirm the reviewed changes and use a fine-grained token limited to this repository. The public site changes after Pages deploys.
 - History can load a previous local or GitHub content version into the ready set. This leaves private drafts in place. Publish separately to update the website. A restore is a new commit and does not rewrite Git history.
+
+## Version 1.3 · Home and navigation
+
+The reader now opens on Quick access. Existing topic links still open directly. Use the bottom bar for Home, Search, Emergency, Calculators and Favorites. Use All topics to browse the full library. Documents groups existing templates and reporting guides. Favorites and recent topics stay in the current browser. The reader contains no publishing controls.
+
+Close all app windows after the update prompt and reopen online. Confirm v1.3 and Ready offline before disconnecting.
