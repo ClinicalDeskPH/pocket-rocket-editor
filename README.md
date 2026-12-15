@@ -121,3 +121,104 @@ Run the tests with Node, including `node safety.test.cjs`. This release checks s
 - [Marked leukocytosis · suspected acute leukemia or CML · AFP 2023 · Leukemia evaluation](https://www.aafp.org/afp/2023/0400/leukemia.pdf)
 - [Vaginal discharge · vaginitis and cervicitis · CDC 2021 · STI treatment guidelines](https://www.cdc.gov/std/treatment-guidelines/default.htm)
 - [DKA & HHS (hyperglycemic crises) · Adult hyperglycemic crises consensus 2024 · Potassium before insulin](https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/)
+
+## Version 1.9 · Targeted clinical review
+
+240 topics including five new entries. Open [Safety](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#safety) for changes. The summaries below cover selected questions. Prior recommendations elsewhere may still need reconciliation. Review local overrides, drug formulations and hospital protocols before clinical use. External references require connectivity. Independent clinician review pending.
+
+### Hypertensive emergency & acute severe hypertension
+
+Assess acute organ injury first. The Philippine recommendations against routine IV labetalol and IV hydralazine are conditional.
+
+- [Philippine CPG 2024 · acute severe BP elevation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12856959/)
+- [DailyMed · IV nicardipine dosing and monitoring](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=372a4381-7302-4df7-81bb-a9521907f867)
+
+### Bronchial asthma — acute exacerbation
+
+GINA 2026 separates acute treatment by severity and age. Reassess before repeating bronchodilators.
+
+- [GINA 2026 · acute care Boxes 9-6 and 12-7](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf)
+- [GINA 2026 · primary care Figure 9](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=36)
+
+### Bronchial asthma — chronic (OPD)
+
+Check inhaler technique, adherence, exacerbations and access to an ICS-containing regimen at follow-up.
+
+- [GINA 2026 · strategy report](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf)
+
+### Type 2 diabetes mellitus
+
+Cardiorenal indications can guide drug selection independently of HbA1c or prior metformin.
+
+- [ADA 2026 · Standards of Care section 9](https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment)
+
+### Anemia & thalassemia
+
+Interpret ferritin by age, menstruation, pregnancy and inflammatory status. A single cutoff cannot cover every patient.
+
+- [ASH 2026 · diagnosis of iron deficiency](https://ashpublications.org/bloodadvances/article/10/21/7353/570502/American-Society-of-Hematology-2026-guidelines-for)
+
+### Pleural effusion & empyema
+
+At pleural pH exactly 7.20, suspected parapneumonic infection is in the high-risk group.
+
+- [BTS 2023 · pleural infection](https://thorax.bmj.com/content/thoraxjnl/early/2023/08/08/thorax-2023-220304.full.pdf)
+
+### Chronic heart failure (OPD)
+
+Document HF phenotype and cause before choosing long-term therapy.
+
+- [ESC 2026 · heart failure assessment](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/heart-failure)
+
+### Goiter & thyroid nodule
+
+Distinguish evaluation of a known nodule from population screening.
+
+- [DOH Philippines 2021 · differentiated thyroid cancer](https://doh-gabay.telehealth.ph/view_guideline.php?id=158)
+
+### Acute glomerulonephritis
+
+KDIGO 2025 provides separate guidance for suspected IgA nephropathy.
+
+- [KDIGO 2025 · IgA nephropathy, practice point 1.2.1](https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline.pdf)
+
+### Sepsis & septic shock
+
+Review resistant gram-negative risk and prior isolates. Use local susceptibility data.
+
+- [IDSA 2026 · resistant gram-negative infections](https://www.idsociety.org/practice-guideline/amr-guidance/)
+
+### Refeeding syndrome · adult risk and monitoring
+
+New topic · Arrhythmia, dyspnea, confusion or new weakness after restarting intake needs urgent monitored assessment.
+
+- [NICE CG32 · adult nutrition support 2017, Box 1](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations)
+
+### Catheter-related bloodstream infection · suspected CRBSI
+
+New topic · Shock, new organ dysfunction or rigors during line use require immediate sepsis assessment.
+
+- [IDSA 2009 · intravascular catheter infection, older guideline](https://www.idsociety.org/practice-guideline/iv-catheter/)
+- [ICU catheter consensus 2020 · paired cultures](https://pmc.ncbi.nlm.nih.gov/articles/PMC7477021/)
+
+### Hearing loss · screening and urgent referral
+
+New topic · Adult sudden hearing loss over ≤3 days within the last 30 days without an external or middle ear explanation needs ENT or emergency assessment within 24 hours.
+
+- [Philippine PHEX 2023 · hearing screening](https://doh-gabay.telehealth.ph/view_guideline.php?id=113)
+- [NICE QS185 2019 · sudden adult hearing loss](https://www.nice.org.uk/guidance/qs185/chapter/Quality-statement-2-Sudden-onset-of-hearing-loss)
+
+### Head and neck cancer · recognition and referral
+
+New topic · Stridor, airway compromise or major bleeding requires emergency transfer and airway support.
+
+- [Philippine DOH 2023 · head and neck cancer](https://doh-gabay.telehealth.ph/view_guideline.php?id=118)
+- [NICE NG12 2015 · suspected cancer section 1.8](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer)
+
+### Antiphospholipid syndrome · diagnostic work-up
+
+New topic · Suspected acute thrombosis, pulmonary embolism, stroke or rapidly evolving organ failure needs emergency care.
+
+- [ACR/EULAR 2023 · APS classification](https://pubmed.ncbi.nlm.nih.gov/37635643/)
+- [Antiphospholipid antibody testing 2021 · persistence and interference](https://pmc.ncbi.nlm.nih.gov/articles/PMC8592860/)
+
