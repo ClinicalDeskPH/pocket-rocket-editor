@@ -1,0 +1,31 @@
+const fs=require('fs'),assert=require('node:assert/strict')
+const s=fs.readFileSync(process.argv[2]||'index.html','utf8')
+const src=s.slice(s.indexOf('const antibiotics25='),s.indexOf('const pedia24='))
+const line=k=>s.split('\n').find(l=>l.startsWith('const '+k+'='))
+const el={abq25:{value:'',focus(){}},abg25:{value:''},abc25:{},ablist25:{}}
+const {a,C,DG}=new Function('document',['C','DG','esc'].map(line).join('\n')+'\n'+src+';return {a:antibiotics25,C,DG}')({getElementById:k=>el[k]})
+const c=C.find(x=>x.id==='abx')
+assert.equal(new Set(a.meta.map(m=>m[0])).size,11)
+assert(!a.available({...c,ref2:c.ref2.slice(0,5)}))
+assert(a.available(c))
+for(const [id,g,k,drugs] of a.meta){
+ const html=a.page(c,id)
+ assert(html.includes('National Antibiotic Guidelines 2018 · printed')&&html.includes('PDF ')&&html.includes('href="#calculators/crcl"'))
+ assert(C.some(x=>x.id===k)&&a.links(k).includes('#abx/'+id))
+ for(const d of drugs)assert(DG.some(x=>x.id===d)&&a.links(d,true).includes('#abx/'+id),d)
+ assert(a.page(c,'').includes('href="#abx/'+id+'"'))
+}
+assert.match(a.page(c,'uti'),/four times daily.*Monohydrate.*twice daily.*PDF 225–226/)
+assert.match(a.page(c,'impetigo'),/Pediatric section only/)
+assert.match(a.page(c,'abscess'),/PDF 189/)
+assert(a.rows(c,'cephalexin','Skin').some(x=>x.id==='cellulitis'))
+a.wire(c)
+el.abq25.value='fosfomycin'
+el.abq25.oninput()
+assert.match(el.ablist25.innerHTML,/1 of 11/)
+el.abg25.value='Skin'
+el.abg25.onchange()
+assert.match(el.ablist25.innerHTML,/0 of 11/)
+el.abc25.onclick()
+assert.match(el.ablist25.innerHTML,/11 of 11/)
+console.log('Passed 11 antibiotic entries, page references, topic and drug links, filters and reset')
