@@ -222,3 +222,13 @@ New topic · Suspected acute thrombosis, pulmonary embolism, stroke or rapidly e
 - [ACR/EULAR 2023 · APS classification](https://pubmed.ncbi.nlm.nih.gov/37635643/)
 - [Antiphospholipid antibody testing 2021 · persistence and interference](https://pmc.ncbi.nlm.nih.gov/articles/PMC8592860/)
 
+
+## Version 2.0 · Smart calculators
+
+[Calculators](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators) opens the new tools alongside the existing calculator library. Context links are generated from individual medication and fluid lines, including published edits. Their presence indicates a possible calculation, never endorsement of a drug, route or dose. Use the return link to reopen the original order tab. No value is inferred from the order.
+
+- [IV infusion](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/pump) converts in both directions. For a weight-based per-minute order, mL/h = dose × kg × 60 ÷ concentration in matching units. Use the final volume. For gravity fluids, use the separate fluid calculator. Check products, compatibility and device limits independently.
+- [Oral dose and supply](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/oral) uses a clinician-entered prescription and per-dose and daily ceilings. Fixed schedules only. Check achievable precision and actual packaging. Clipboard copies persist separately.
+- [Dose to volume](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/volume), [weight-based amount](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/weightdose) and [serum magnesium](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/magnesium) display the calculation. Medication salts and serum concentrations are different quantities.
+
+Patient fields are optional and kept in memory. Save, then apply to compatible fields after confirming the patient. Use Clear patient before every switch. Check all remaining fields. Do not enter identifiers. Allergies and pregnancy are reminders and do not trigger interaction screening. Clinical review is pending. Run node smart.test.cjs alongside the existing test scripts.
