@@ -246,3 +246,11 @@ Run node emergency.test.cjs in addition to the previous checks. General referenc
 [Search 20 offline summaries](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#cpg) from Home, OPD or All topics. Each summary links to DOH GABAY online. These are selected questions from different editions. The date on a summary does not certify the rest of the linked topic. Check newer orders and full eligibility criteria.
 
 Revised diabetes screening and uncomplicated cystitis criteria. Removed an illustrative costing dose from the leptospirosis prophylaxis text. Calculator formulas are unchanged.
+
+## Version 2.4 · Pediatric Dose Assistant
+
+[Open the assistant](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/pediatric). This standalone oral calculator uses measured kg, age in completed years and a verified single-ingredient regimen. Coverage is intentionally limited to ages 2–11 and 5–80 kg. Available examples are paracetamol or ibuprofen for acute pain and a selected three-day azithromycin regimen for bacterial otitis media. It also accepts verified fixed oral doses with user-supplied limits. Review the embedded sources and local protocols. Do not combine schedules with other calculators.
+
+Check the label, oral syringe graduations, previous doses and time since the last dose. Exact conversions only. The tablet option requires suitability confirmation and allows halves only when explicitly confirmed. The calculator does not choose therapy, evaluate disease, verify time intervals or adjust for comorbidities. Values are transient and independent of the shared patient panel.
+
+Run node pediatric.test.cjs index.html for arithmetic and simulated form tests.
