@@ -232,3 +232,11 @@ New topic · Suspected acute thrombosis, pulmonary embolism, stroke or rapidly e
 - [Dose to volume](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/volume), [weight-based amount](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/weightdose) and [serum magnesium](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/magnesium) display the calculation. Medication salts and serum concentrations are different quantities.
 
 Patient fields are optional and kept in memory. Save, then apply to compatible fields after confirming the patient. Use Clear patient before every switch. Check all remaining fields. Do not enter identifiers. Allergies and pregnancy are reminders and do not trigger interaction screening. Clinical review is pending. Run node smart.test.cjs alongside the existing test scripts.
+
+## Version 2.1 · Emergency mode
+
+Open [Emergency](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#emergency) for 18 searchable pathways. The initial prompts use the existing emergency library. The full protocols and order links use current topic entries, including published edits. Review them against local procedures. No new doses or clinical clearance rules are introduced.
+
+Each pathway includes a reassessment prompt, transfer handoff, local resources and links to relevant tools. The optional reminder uses a clinician-selected interval of 1–120 minutes. It shows one visual countdown in the current tab. Clearing the patient, leaving the page or reloading cancels it. Browser suspension can delay the display. Use independent clinical timing and monitoring. No background notifications or patient records are created.
+
+Run node emergency.test.cjs in addition to the previous checks. General references are the [Resuscitation Council UK ABCDE approach](https://www.resus.org.uk/library/abcde-approach) and the [WHO Emergency Care Toolkit](https://www.who.int/teams/integrated-health-services/clinical-services-and-systems/emergency-and-critical-care/emergency-care-toolkit).
