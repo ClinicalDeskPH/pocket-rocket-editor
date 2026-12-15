@@ -72,3 +72,11 @@ MLS Electrolytes pp. 3–4 informed the examples. Three bags with 30 mEq each co
 [Open Barrio Doctor](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#barrio) for 20 complaint guides, 18 emergency pathways, ABCDE and transfer prompts, 19 resource settings and a clinician-led disposition review. Resource settings are browser-local. Recheck before each shift. No disposition responses are stored by this module. Online sources need a connection. The four review prompts are not a validated triage scale. Review against local protocols before use.
 
 Run `node barrio.test.cjs` and `node test14.cjs` from the repository root. Close all installed app windows and tabs when Update ready appears, reopen online and check v1.6.0 and Ready offline.
+
+## Version 1.7 · Search and clinical safety
+
+Use Search to filter topics, first actions and orders, pediatric orders, drugs, calculators and symptoms. Selecting a result or pressing Enter keeps up to six terms in memory until reload. Use Home to repeat or clear them. Avoid patient information. Calculator pins, favorite folders and local review flags stay on this browser. Reports are copied for manual review only.
+
+[Safety center](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#safety) checks amounts against verified limits supplied by the clinician. Duplicate screening is limited to exact normalized names and selected aliases. No automatic interaction clearance, dose approval or independent clinical sign-off. Reference years come from citation titles, not review dates.
+
+Run `node search.test.cjs`, `node test14.cjs` and `node barrio.test.cjs` from the repository root.
