@@ -8,6 +8,11 @@ assert.equal(new Set(p.data.map(x=>x[0])).size,20)
 for(const [id,year,group,title,who,body,ids] of p.data){
  const view=p.page(String(id))
  assert(view.includes(body)&&view.includes(who)&&view.includes('https://doh-gabay.telehealth.ph/view_guideline.php?id='+id+'"'))
+ assert(view.includes("https://www.google.com/search?q=")&&view.includes("May be unavailable"))
+ const noAlt=[98,100,106,123,124].includes(id)
+ assert.equal(view.includes("No alternate copy verified"),noAlt)
+ assert.equal((view.match(/href="https:/g)||[]).length,noAlt?2:3)
+ assert(!view.includes("undefined"))
  assert(p.results('',group).includes(title))
  for(const k of ids.split(' '))assert(view.includes('href="#'+k+'"')&&p.links(k).includes('#cpg/'+id+'"'),k)
 }
