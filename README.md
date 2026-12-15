@@ -60,3 +60,9 @@ Run node test14.cjs in this folder for software checks. These tests do not const
 ## Version 1.4.1 · Moonlighting review
 
 [Read the update log](MOONLIGHTING.md) or open Moonlighting updates on Home. This release adds 18 topics and revises 64. It leaves existing content.json overrides in place. Review older edits before republishing, since an override can supersede a bundled revision.
+
+## Version 1.5 · Adult electrolytes
+
+Open [Electrolytes](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/electrolytes) for 20 tools. Five existing calculator routes are retained. Effective osmolality now also has its own form. The full directory has 51 calculators. Run `node test14.cjs` from the repository root for arithmetic and input checks.
+
+MLS Electrolytes pp. 3–4 informed the examples. Three bags with 30 mEq each contain 90 mEq in total. The hypernatremia example changes weight and goal, so its pump setting is excluded. Check every formulation, rate and lab independently against local protocols. Theoretical estimates do not prescribe treatment. Clinical validation is pending.
