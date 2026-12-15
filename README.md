@@ -50,3 +50,9 @@ New diseases use existing specialty categories. Custom medication references are
 The reader now opens on Quick access. Existing topic links still open directly. Use the bottom bar for Home, Search, Emergency, Calculators and Favorites. Use All topics to browse the full library. Documents groups existing templates and reporting guides. Favorites and recent topics stay in the current browser. The reader contains no publishing controls.
 
 Close all app windows after the update prompt and reopen online. Confirm v1.3 and Ready offline before disconnecting.
+
+## Version 1.4 · Expanded medical calculators
+
+Open Calculators to find 36 tools. The earlier pediatric, infusion and ward panels remain under More tools and references. Forms run locally with no saved inputs. External reference links require internet. Each result needs independent clinical review. These tools are experimental and cannot establish a diagnosis or authorize treatment. The insulin tool converts an existing IV order only. MELD-Na is historical. BMI-for-age uses WHO 2007 monthly LMS data for months 61–228.
+
+Run node test14.cjs in this folder for software checks. These tests do not constitute clinical validation.
