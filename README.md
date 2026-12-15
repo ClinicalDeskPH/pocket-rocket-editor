@@ -66,3 +66,9 @@ Run node test14.cjs in this folder for software checks. These tests do not const
 Open [Electrolytes](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/electrolytes) for 20 tools. Five existing calculator routes are retained. Effective osmolality now also has its own form. The full directory has 51 calculators. Run `node test14.cjs` from the repository root for arithmetic and input checks.
 
 MLS Electrolytes pp. 3–4 informed the examples. Three bags with 30 mEq each contain 90 mEq in total. The hypernatremia example changes weight and goal, so its pump setting is excluded. Check every formulation, rate and lab independently against local protocols. Theoretical estimates do not prescribe treatment. Clinical validation is pending.
+
+## Version 1.6.0 · Barrio Doctor
+
+[Open Barrio Doctor](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#barrio) for 20 complaint guides, 18 emergency pathways, ABCDE and transfer prompts, 19 resource settings and a clinician-led disposition review. Resource settings are browser-local. Recheck before each shift. No disposition responses are stored by this module. Online sources need a connection. The four review prompts are not a validated triage scale. Review against local protocols before use.
+
+Run `node barrio.test.cjs` and `node test14.cjs` from the repository root. Close all installed app windows and tabs when Update ready appears, reopen online and check v1.6.0 and Ready offline.
