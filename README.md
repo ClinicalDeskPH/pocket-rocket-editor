@@ -56,3 +56,7 @@ Close all app windows after the update prompt and reopen online. Confirm v1.3 an
 Open Calculators to find 36 tools. The earlier pediatric, infusion and ward panels remain under More tools and references. Forms run locally with no saved inputs. External reference links require internet. Each result needs independent clinical review. These tools are experimental and cannot establish a diagnosis or authorize treatment. The insulin tool converts an existing IV order only. MELD-Na is historical. BMI-for-age uses WHO 2007 monthly LMS data for months 61–228.
 
 Run node test14.cjs in this folder for software checks. These tests do not constitute clinical validation.
+
+## Version 1.4.1 · Moonlighting review
+
+[Read the update log](MOONLIGHTING.md) or open Moonlighting updates on Home. This release adds 18 topics and revises 64. It leaves existing content.json overrides in place. Review older edits before republishing, since an override can supersede a bundled revision.
