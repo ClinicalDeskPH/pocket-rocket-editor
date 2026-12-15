@@ -240,3 +240,9 @@ Open [Emergency](https://tristanmarkmulles-creator.github.io/pocket-rocket-edito
 Each pathway includes a reassessment prompt, transfer handoff, local resources and links to relevant tools. The optional reminder uses a clinician-selected interval of 1–120 minutes. It shows one visual countdown in the current tab. Clearing the patient, leaving the page or reloading cancels it. Browser suspension can delay the display. Use independent clinical timing and monitoring. No background notifications or patient records are created.
 
 Run node emergency.test.cjs in addition to the previous checks. General references are the [Resuscitation Council UK ABCDE approach](https://www.resus.org.uk/library/abcde-approach) and the [WHO Emergency Care Toolkit](https://www.who.int/teams/integrated-health-services/clinical-services-and-systems/emergency-and-critical-care/emergency-care-toolkit).
+
+## Version 2.2 · Philippine CPGs
+
+[Search 20 offline summaries](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#cpg) from Home, OPD or All topics. Each summary links to DOH GABAY online. These are selected questions from different editions. The date on a summary does not certify the rest of the linked topic. Check newer orders and full eligibility criteria.
+
+Revised diabetes screening and uncomplicated cystitis criteria. Removed an illustrative costing dose from the leptospirosis prophylaxis text. Calculator formulas are unchanged.
