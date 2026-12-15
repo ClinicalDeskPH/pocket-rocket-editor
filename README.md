@@ -80,3 +80,44 @@ Use Search to filter topics, first actions and orders, pediatric orders, drugs, 
 [Safety center](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#safety) checks amounts against verified limits supplied by the clinician. Duplicate screening is limited to exact normalized names and selected aliases. No automatic interaction clearance, dose approval or independent clinical sign-off. Reference years come from citation titles, not review dates.
 
 Run `node search.test.cjs`, `node test14.cjs` and `node barrio.test.cjs` from the repository root.
+
+## Version 1.8 · Clinical safety
+
+Open the [Safety center](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#safety) to review seven targeted safety revisions, dated sources and older references. Open [Drip calculator](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#dripcalc) to compare a label with a preset. Selecting a preset hides rates until concentration matches. No order or patient-specific clearance is generated.
+
+Run the tests with Node, including `node safety.test.cjs`. This release checks structure, references and arithmetic. Independent clinical review remains pending. Old overrides can replace revised text. Check them before republishing.
+
+### Sources added or clarified
+
+- [Acute heart failure · ESC 2023 focused update · Acute and chronic heart failure](https://pubmed.ncbi.nlm.nih.gov/37622666/)
+- [Hemoptysis · AFP 2022 · Hemoptysis evaluation and management](https://www.aafp.org/afp/2022/0200/p144.pdf)
+- [Cholera & severe dehydration · WHO 2026 · Cholera overview and rehydration](https://www.who.int/news-room/fact-sheets/detail/Cholera)
+- [Peritonitis (secondary) · IDSA 2024 · Complicated intra-abdominal infection, assessment and diagnosis](https://www.idsociety.org/practice-guideline/intra-abdominal-infections/)
+- [Tetanus · CDC 2026 · Clinical care of established tetanus](https://www.cdc.gov/tetanus/hcp/clinical-care/index.html)
+- [Mumps · CDC 2025 · Clinical overview of mumps](https://www.cdc.gov/mumps/hcp/clinical-overview/index.html)
+- [Varicella & herpes zoster · CDC 2024 · Clinical overview of varicella](https://www.cdc.gov/chickenpox/hcp/clinical-overview/)
+- [Hypokalemia · AFP 2023 · Potassium disorders](https://www.aafp.org/afp/2023/0100/potassium-disorders-hypokalemia-hyperkalemia.pdf)
+- [Hypocalcemia · Society for Endocrinology 2016 · Adult acute hypocalcemia](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/)
+- [Benzodiazepine overdose · AHA 2025 · Special circumstances, benzodiazepine poisoning](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation%E2%81%A0)
+- [Hydrocarbon ingestion (kerosene, gasoline) · RCH 2017 · Pediatric hydrocarbon poisoning](https://www.rch.org.au/clinicalguide/guideline_index/Hydrocarbon_poisoning/)
+- [Isoniazid (INH) toxicity · AFP 1998 · Isoniazid overdose, historical background only](https://pubmed.ncbi.nlm.nih.gov/9490997/)
+- [Antipsychotic toxicity & reactions · RCH 2019 · Pediatric quetiapine poisoning only](https://www.rch.org.au/clinicalguide/guideline_index/Quetiapine_poisoning/)
+- [Superior vena cava syndrome · Review 2022 · Malignant superior vena cava syndrome](https://pubmed.ncbi.nlm.nih.gov/35004083/)
+- [Neonatal polycythemia · UCSF 2023 · Neonatal polycythemia, infants at least 34 weeks gestation](https://medconnection.ucsfbenioffchildrens.org/polycythemia-guidelines)
+- [Common ER & OPD drugs · Philippine National Formulary 2017 · 8th edition, historical listing only](https://caro.doh.gov.ph/wp-content/uploads/2018/04/PNF-8th-edition.pdf)
+- [Clinical formulas · Adrogué and Madias 1997 · Sodium prediction equation only](https://pubmed.ncbi.nlm.nih.gov/9083234/)
+- [Writing admitting orders & SOAP notes · ISMP 2021 · Error-prone abbreviations and dose designations](https://www.ismp.org/system/files/resources/2021-02/Error%20Prone%20Abbreviations%202021_0.pdf)
+- [X-ray views & imaging requests · ACR 2020 · Acute ankle trauma imaging only](https://pubmed.ncbi.nlm.nih.gov/33153549/)
+- [Acute otitis media in children · RCH 2021 · Acute otitis media](https://www.rch.org.au/clinicalguide/guideline_index/Acute_otitis_media/)
+- [Inhaled foreign body in a child · RCH 2021 · Inhaled foreign bodies](https://www.rch.org.au/clinicalguide/guideline_index/Foreign_bodies_inhaled/)
+- [Swallowed objects · batteries, magnets and coins · RCH 2024 · Foreign body ingestion](https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/)
+- [Intussusception · RCH 2026 · Intussusception](https://www.rch.org.au/clinicalguide/guideline_index/intussusception/)
+- [Candidal diaper dermatitis · RCH 2024 · Nappy rash](https://www.rch.org.au/clinicalguide/guideline_index/Nappy_rash/)
+- [Chest pain in children and adolescents · RCH 2023 · Pediatric chest pain](https://www.rch.org.au/clinicalguide/guideline_index/chest_pain/)
+- [Hypernatremia in adults · Korean Journal of Internal Medicine 2023 · Adult hypernatremia](https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/)
+- [Adult erythrocytosis · high Hb or hematocrit · CMAJ 2020 · Investigation and management of erythrocytosis](https://pubmed.ncbi.nlm.nih.gov/32778603/)
+- [Thrombocytopenia in adults · AFP 2022 · Thrombocytopenia](https://www.aafp.org/afp/2022/0900/thrombocytopenia)
+- [Suspected heparin-induced thrombocytopenia · ASH 2018 · HIT pocket guide](https://www.hematology.org/-/media/hematology/files/education/clinicians/guidelines-quality/documents/ash_vte_hit_pocketguide.pdf)
+- [Marked leukocytosis · suspected acute leukemia or CML · AFP 2023 · Leukemia evaluation](https://www.aafp.org/afp/2023/0400/leukemia.pdf)
+- [Vaginal discharge · vaginitis and cervicitis · CDC 2021 · STI treatment guidelines](https://www.cdc.gov/std/treatment-guidelines/default.htm)
+- [DKA & HHS (hyperglycemic crises) · Adult hyperglycemic crises consensus 2024 · Potassium before insulin](https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/)
