@@ -56,3 +56,20 @@ assert(page.indexOf('#abx')>page.indexOf('More resources'))
 assert(page.includes('Recently viewed')&&page.includes('My shortcuts'))
 assert(draw(()=>[],()=>'',{history:()=>'',frequent23:()=>''},()=>'', 'v2.8').includes('Topics you open'))
 console.log('Dashboard links, settings and empty history passed')
+
+const area=new Function('items13','links13',grab('function cases281(', 'function page13(')+';return cases281')(
+ er=>er==='emergency'?['arrest','dripcalc','sepsis','vent','ivf']:['abx','pedscalc','uti','drugguide','cap','renal'],
+ ids=>ids.map(id=>'<a href="#'+id+'">'+id+'</a>').join(''))
+for(const er of [false,true]){
+ const [before,after]=area(er).split('<details class="resources281">')
+ assert(before.includes(er?'#arrest':'#uti')&&before.includes(er?'#sepsis':'#cap'))
+ for(const k of ['abx','cpg','barrio/'+(er?'emergency':'symptoms'),'calculators',er?'dripcalc':'pedscalc']){
+  assert(!before.includes('#'+k))
+  assert.equal(after.split('href="#'+k+'"').length,2)
+ }
+}
+assert(!grab('function page13(k){','function isHub13(').includes("if(k==='opd'||k==='library')"))
+assert(code.includes("if(k==='opd')return h+cases281(false)"))
+const erPage=grab('function page(id){',' const [key,title,first,kit,ids]=e')
+assert(erPage.indexOf('id="paths21"')>=0&&erPage.indexOf('id="paths21"')<erPage.indexOf('cases281(true)'))
+console.log('Case order and collapsed reference links passed')
