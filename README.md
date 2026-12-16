@@ -1,6 +1,6 @@
 # Pocket Rocket Reader
 
-[Open the read-only app](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/). This independent, noncommercial adaptation uses [Moonlighter’s Pocket Rocket](https://github.com/Zoltrak-web/pocket-rocket) content and icons. Content licensed under CC BY-NC-SA 4.0. See LICENSE. Clinical information is unverified. Check it independently before use.
+[Open the read-only app](https://clinicaldeskph.github.io/pocket-rocket-editor/). This independent, noncommercial adaptation uses [Moonlighter’s Pocket Rocket](https://github.com/Zoltrak-web/pocket-rocket) content and icons. Content licensed under CC BY-NC-SA 4.0. See LICENSE. Clinical information is unverified. Check it independently before use.
 
 Install from Safari with Share → Add to Home Screen or use Install app in Chrome. Open online and wait for Ready offline. External websites need internet. Reopen online to load published updates. If an update arrives while using the app, select New edition to reload when convenient.
 
@@ -42,7 +42,7 @@ New diseases use existing specialty categories. Custom medication references are
 - Open the private laptop publisher locally. Use Backups and import → Load JSON to carry forward an earlier export. Keep private HTML backups off GitHub.
 - Use Save draft for unfinished entries and Mark ready for the release set. Drafts, tokens and local history are excluded from content.json.
 - Use Preview to inspect a card. Review all copied information, references and clinical details before marking it ready. Duplicating a card with alternate orders uses only the main and first pediatric order sets.
-- Publish to GitHub compares the ready set with main. Confirm the reviewed changes and use a fine-grained token limited to this repository. The public site changes after Pages deploys.
+- Publish to GitHub compares the ready set with main. Confirm the reviewed changes and use a fine-grained token with ClinicalDeskPH as the resource owner and Contents read and write access limited to pocket-rocket-editor. The public site changes after Pages deploys.
 - History can load a previous local or GitHub content version into the ready set. This leaves private drafts in place. Publish separately to update the website. A restore is a new commit and does not rewrite Git history.
 
 ## Version 1.3 · Home and navigation
@@ -63,13 +63,13 @@ Run node test14.cjs in this folder for software checks. These tests do not const
 
 ## Version 1.5 · Adult electrolytes
 
-Open [Electrolytes](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/electrolytes) for 20 tools. Five existing calculator routes are retained. Effective osmolality now also has its own form. The full directory has 51 calculators. Run `node test14.cjs` from the repository root for arithmetic and input checks.
+Open [Electrolytes](https://clinicaldeskph.github.io/pocket-rocket-editor/#calculators/electrolytes) for 20 tools. Five existing calculator routes are retained. Effective osmolality now also has its own form. The full directory has 51 calculators. Run `node test14.cjs` from the repository root for arithmetic and input checks.
 
 MLS Electrolytes pp. 3–4 informed the examples. Three bags with 30 mEq each contain 90 mEq in total. The hypernatremia example changes weight and goal, so its pump setting is excluded. Check every formulation, rate and lab independently against local protocols. Theoretical estimates do not prescribe treatment. Clinical validation is pending.
 
 ## Version 1.6.0 · Barrio Doctor
 
-[Open Barrio Doctor](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#barrio) for 20 complaint guides, 18 emergency pathways, ABCDE and transfer prompts, 19 resource settings and a clinician-led disposition review. Resource settings are browser-local. Recheck before each shift. No disposition responses are stored by this module. Online sources need a connection. The four review prompts are not a validated triage scale. Review against local protocols before use.
+[Open Barrio Doctor](https://clinicaldeskph.github.io/pocket-rocket-editor/#barrio) for 20 complaint guides, 18 emergency pathways, ABCDE and transfer prompts, 19 resource settings and a clinician-led disposition review. Resource settings are browser-local. Recheck before each shift. No disposition responses are stored by this module. Online sources need a connection. The four review prompts are not a validated triage scale. Review against local protocols before use.
 
 Run `node barrio.test.cjs` and `node test14.cjs` from the repository root. Close all installed app windows and tabs when Update ready appears, reopen online and check v1.6.0 and Ready offline.
 
@@ -77,13 +77,13 @@ Run `node barrio.test.cjs` and `node test14.cjs` from the repository root. Close
 
 Use Search to filter topics, first actions and orders, pediatric orders, drugs, calculators and symptoms. Selecting a result or pressing Enter keeps up to six terms in memory until reload. Use Home to repeat or clear them. Avoid patient information. Calculator pins, favorite folders and local review flags stay on this browser. Reports are copied for manual review only.
 
-[Safety center](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#safety) checks amounts against verified limits supplied by the clinician. Duplicate screening is limited to exact normalized names and selected aliases. No automatic interaction clearance, dose approval or independent clinical sign-off. Reference years come from citation titles, not review dates.
+[Safety center](https://clinicaldeskph.github.io/pocket-rocket-editor/#safety) checks amounts against verified limits supplied by the clinician. Duplicate screening is limited to exact normalized names and selected aliases. No automatic interaction clearance, dose approval or independent clinical sign-off. Reference years come from citation titles, not review dates.
 
 Run `node search.test.cjs`, `node test14.cjs` and `node barrio.test.cjs` from the repository root.
 
 ## Version 1.8 · Clinical safety
 
-Open the [Safety center](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#safety) to review seven targeted safety revisions, dated sources and older references. Open [Drip calculator](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#dripcalc) to compare a label with a preset. Selecting a preset hides rates until concentration matches. No order or patient-specific clearance is generated.
+Open the [Safety center](https://clinicaldeskph.github.io/pocket-rocket-editor/#safety) to review seven targeted safety revisions, dated sources and older references. Open [Drip calculator](https://clinicaldeskph.github.io/pocket-rocket-editor/#dripcalc) to compare a label with a preset. Selecting a preset hides rates until concentration matches. No order or patient-specific clearance is generated.
 
 Run the tests with Node, including `node safety.test.cjs`. This release checks structure, references and arithmetic. Independent clinical review remains pending. Old overrides can replace revised text. Check them before republishing.
 
@@ -124,7 +124,7 @@ Run the tests with Node, including `node safety.test.cjs`. This release checks s
 
 ## Version 1.9 · Targeted clinical review
 
-240 topics including five new entries. Open [Safety](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#safety) for changes. The summaries below cover selected questions. Prior recommendations elsewhere may still need reconciliation. Review local overrides, drug formulations and hospital protocols before clinical use. External references require connectivity. Independent clinician review pending.
+240 topics including five new entries. Open [Safety](https://clinicaldeskph.github.io/pocket-rocket-editor/#safety) for changes. The summaries below cover selected questions. Prior recommendations elsewhere may still need reconciliation. Review local overrides, drug formulations and hospital protocols before clinical use. External references require connectivity. Independent clinician review pending.
 
 ### Hypertensive emergency & acute severe hypertension
 
@@ -225,17 +225,17 @@ New topic · Suspected acute thrombosis, pulmonary embolism, stroke or rapidly e
 
 ## Version 2.0 · Smart calculators
 
-[Calculators](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators) opens the new tools alongside the existing calculator library. Context links are generated from individual medication and fluid lines, including published edits. Their presence indicates a possible calculation, never endorsement of a drug, route or dose. Use the return link to reopen the original order tab. No value is inferred from the order.
+[Calculators](https://clinicaldeskph.github.io/pocket-rocket-editor/#calculators) opens the new tools alongside the existing calculator library. Context links are generated from individual medication and fluid lines, including published edits. Their presence indicates a possible calculation, never endorsement of a drug, route or dose. Use the return link to reopen the original order tab. No value is inferred from the order.
 
-- [IV infusion](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/pump) converts in both directions. For a weight-based per-minute order, mL/h = dose × kg × 60 ÷ concentration in matching units. Use the final volume. For gravity fluids, use the separate fluid calculator. Check products, compatibility and device limits independently.
-- [Oral dose and supply](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/oral) uses a clinician-entered prescription and per-dose and daily ceilings. Fixed schedules only. Check achievable precision and actual packaging. Clipboard copies persist separately.
-- [Dose to volume](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/volume), [weight-based amount](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/weightdose) and [serum magnesium](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/magnesium) display the calculation. Medication salts and serum concentrations are different quantities.
+- [IV infusion](https://clinicaldeskph.github.io/pocket-rocket-editor/#calculators/pump) converts in both directions. For a weight-based per-minute order, mL/h = dose × kg × 60 ÷ concentration in matching units. Use the final volume. For gravity fluids, use the separate fluid calculator. Check products, compatibility and device limits independently.
+- [Oral dose and supply](https://clinicaldeskph.github.io/pocket-rocket-editor/#calculators/oral) uses a clinician-entered prescription and per-dose and daily ceilings. Fixed schedules only. Check achievable precision and actual packaging. Clipboard copies persist separately.
+- [Dose to volume](https://clinicaldeskph.github.io/pocket-rocket-editor/#calculators/volume), [weight-based amount](https://clinicaldeskph.github.io/pocket-rocket-editor/#calculators/weightdose) and [serum magnesium](https://clinicaldeskph.github.io/pocket-rocket-editor/#calculators/magnesium) display the calculation. Medication salts and serum concentrations are different quantities.
 
 Patient fields are optional and kept in memory. Save, then apply to compatible fields after confirming the patient. Use Clear patient before every switch. Check all remaining fields. Do not enter identifiers. Allergies and pregnancy are reminders and do not trigger interaction screening. Clinical review is pending. Run node smart.test.cjs alongside the existing test scripts.
 
 ## Version 2.1 · Emergency mode
 
-Open [Emergency](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#emergency) for 18 searchable pathways. The initial prompts use the existing emergency library. The full protocols and order links use current topic entries, including published edits. Review them against local procedures. No new doses or clinical clearance rules are introduced.
+Open [Emergency](https://clinicaldeskph.github.io/pocket-rocket-editor/#emergency) for 18 searchable pathways. The initial prompts use the existing emergency library. The full protocols and order links use current topic entries, including published edits. Review them against local procedures. No new doses or clinical clearance rules are introduced.
 
 Each pathway includes a reassessment prompt, transfer handoff, local resources and links to relevant tools. The optional reminder uses a clinician-selected interval of 1–120 minutes. It shows one visual countdown in the current tab. Clearing the patient, leaving the page or reloading cancels it. Browser suspension can delay the display. Use independent clinical timing and monitoring. No background notifications or patient records are created.
 
@@ -243,13 +243,13 @@ Run node emergency.test.cjs in addition to the previous checks. General referenc
 
 ## Version 2.2 · Philippine CPGs
 
-[Search 20 offline summaries](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#cpg) from Home, OPD or All topics. Each summary links to DOH GABAY online. These are selected questions from different editions. The date on a summary does not certify the rest of the linked topic. Check newer orders and full eligibility criteria.
+[Search 20 offline summaries](https://clinicaldeskph.github.io/pocket-rocket-editor/#cpg) from Home, OPD or All topics. Each summary links to DOH GABAY online. These are selected questions from different editions. The date on a summary does not certify the rest of the linked topic. Check newer orders and full eligibility criteria.
 
 Revised diabetes screening and uncomplicated cystitis criteria. Removed an illustrative costing dose from the leptospirosis prophylaxis text. Calculator formulas are unchanged.
 
 ## Version 2.4 · Pediatric Dose Assistant
 
-[Open the assistant](https://tristanmarkmulles-creator.github.io/pocket-rocket-editor/#calculators/pediatric). This standalone oral calculator uses measured kg, age in completed years and a verified single-ingredient regimen. Coverage is intentionally limited to ages 2–11 and 5–80 kg. Available examples are paracetamol or ibuprofen for acute pain and a selected three-day azithromycin regimen for bacterial otitis media. It also accepts verified fixed oral doses with user-supplied limits. Review the embedded sources and local protocols. Do not combine schedules with other calculators.
+[Open the assistant](https://clinicaldeskph.github.io/pocket-rocket-editor/#calculators/pediatric). This standalone oral calculator uses measured kg, age in completed years and a verified single-ingredient regimen. Coverage is intentionally limited to ages 2–11 and 5–80 kg. Available examples are paracetamol or ibuprofen for acute pain and a selected three-day azithromycin regimen for bacterial otitis media. It also accepts verified fixed oral doses with user-supplied limits. Review the embedded sources and local protocols. Do not combine schedules with other calculators.
 
 Check the label, oral syringe graduations, previous doses and time since the last dose. Exact conversions only. The tablet option requires suitability confirmation and allows halves only when explicitly confirmed. The calculator does not choose therapy, evaluate disease, verify time intervals or adjust for comorbidities. Values are transient and independent of the shared patient panel.
 
