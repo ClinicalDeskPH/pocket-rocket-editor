@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Update Pocket Rocket</title>
+<style>body{margin:12vh auto;padding:24px;max-width:420px;font:17px/1.5 system-ui;color:#152948;background:#f4f7fc}img{border-radius:20px}h1{font-size:26px}a{display:inline-block;padding:12px 16px;background:#1359b6;color:white;text-decoration:none;border-radius:14px}</style>
+<img src="./icons/rocket-apple-touch-icon.png" alt="" width="80" height="80"><h1>Pocket Rocket</h1>
+<p id="msg" role="status">Checking for the latest version…</p>
+<a href="./index.html?fresh=1#home" id="open" hidden style="display:none">Open Pocket Rocket</a>
+<script>
+const msg=document.getElementById('msg'),link=document.getElementById('open');
+let done=false;
+function finish(ok){
+ if(done)return;
+ done=true;
+ if(ok){location.replace(link.href);return}
+ msg.textContent='Could not confirm the offline update. Close other Pocket Rocket windows and try again while online.';
+ link.hidden=false;link.style.display='inline-block'
+}
+setTimeout(()=>finish(false),18000);
+(async()=>{
+ if(!('serviceWorker' in navigator))return finish(true);
+ const reg=await navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'});
+ if(!reg.installing)await reg.update();
+ const worker=reg.installing||reg.waiting||reg.active;
+ if(!worker)return finish(false);
+ const check=()=>{
+  if(worker.state==='activated')finish(true);
+  else if(worker.state==='redundant')finish(false)
+ };
+ worker.addEventListener('statechange',check);check()
+})().catch(()=>finish(false))
+</script></html>
