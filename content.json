@@ -1,5 +1,835 @@
 {
-  "format": 1,
-  "revision": "Original",
-  "changes": {}
+  "format": 2,
+  "revision": "2026-12-18T03:35:41.074Z",
+  "changes": {
+    "ml_insect": {
+      "id": "ml_insect",
+      "t": "Insect bites and stings · local reactions",
+      "g": 13,
+      "tags": "papular urticaria itchy insect bite sting allergic reaction moonlighting insect",
+      "gl": [
+        "Moonlighting review · 1.4.1"
+      ],
+      "ref": [
+        "Moonlighting seminar · Top 10 Dermatologic Cases · 2024 edition · PDF 7",
+        [
+          "nice.org.uk · Insect bites and stings · local reactions",
+          "https://www.nice.org.uk/guidance/ng182/resources/insect-bites-and-stings-antimicrobial-prescribing-pdf-66142018322629"
+        ],
+        [
+          "resus.org.uk · Insect bites and stings · local reactions",
+          "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf"
+        ]
+      ],
+      "set": "Assess first for anaphylaxis. Mammalian bites require a separate exposure assessment.",
+      "danger": [
+        "Airway symptoms, wheezing, collapse, rapidly progressive swelling, sting inside the mouth or severe pain with systemic illness.",
+        "Remember: Do not routinely use topical antibiotics on uncomplicated bites. Look for signs of secondary infection before considering antibiotic treatment."
+      ],
+      "first": [
+        "Activate the anaphylaxis pathway immediately for airway, breathing or circulation compromise.",
+        "Check lesion timing, distribution, travel, fever and signs of secondary infection."
+      ],
+      "sx": {
+        "s": [
+          "Sudden itch or swelling following exposure, sometimes multiple grouped papules."
+        ],
+        "g": [
+          "Look for puncta, edema, warmth, tenderness, pus and spread."
+        ],
+        "p": []
+      },
+      "dx": [
+        "Early itch and erythema usually reflect inflammation. Progressive pain, purulence or fever requires reassessment."
+      ],
+      "sev": [
+        "Separate local swelling from airway, breathing or circulatory compromise and from later infection."
+      ],
+      "ddx": [
+        "Cellulitis, scabies, contact dermatitis, vector-borne illness."
+      ],
+      "icd": [],
+      "ord": {
+        "D": [
+          "N/A"
+        ],
+        "I": [
+          "N/A"
+        ],
+        "L": [
+          "Routine testing is unnecessary for a simple local reaction. Investigate fever or systemic features by exposure."
+        ],
+        "M": [
+          "1. Cetirizine 10 mg/tab #14 Sig: Take 1 tablet once daily at bedtime as needed for itching.",
+          "2. If eroded or infected: Betamethasone + mupirocin ointment #1 Sig: Apply to affected limb areas twice daily for 1–2 weeks.",
+          "3. If not eroded or infected: Mometasone furoate 0.1% cream #1 Sig: Apply to affected limb areas once daily for 1–2 weeks.",
+          "4. Mild soap: Use daily.",
+          "5. Mild emollient: Apply 3–4× daily."
+        ],
+        "B": [
+          "N/A"
+        ],
+        "O": [
+          "Clean the area, apply a cool compress and document the extent of swelling."
+        ]
+      },
+      "dispo": [
+        "Escalate rapidly worsening reactions, high-risk sites or systemic features."
+      ],
+      "home": [
+        "* Wash with soap and water; use an ice pack.",
+        "* Wear protective clothing and use appropriate insect repellent.",
+        "* Use mosquito nets and address insect exposure."
+      ],
+      "bg": {
+        "b": "",
+        "d": "",
+        "e": ""
+      },
+      "soap": {
+        "day": "Initial assessment",
+        "s": [
+          "Itching shortly after insect exposure."
+        ],
+        "o": [
+          "Grouped papules without systemic features."
+        ],
+        "a": [
+          "Local bite reaction."
+        ],
+        "p": [
+          "Symptom care and emergency precautions for progression."
+        ]
+      }
+    },
+    "custom_7d58fd34022b64d2e6b0df16": {
+      "id": "custom_7d58fd34022b64d2e6b0df16",
+      "t": "SEBORRHEIC DERMATITIS",
+      "tags": "Dandruff",
+      "gl": [
+        "Topnotch"
+      ],
+      "ref": [
+        "Topnotch Moonlighting Seminar"
+      ],
+      "g": 13,
+      "set": "c",
+      "danger": [
+        "Antifungal treatment is central. Use low-potency topical corticosteroids only for short-term control of inflammation when appropriate, particularly on the face."
+      ],
+      "first": [
+        "N/A"
+      ],
+      "sx": {
+        "s": [
+          "Greasy scale and erythema, especially on the scalp and seborrheic areas."
+        ],
+        "g": [
+          "OPD"
+        ],
+        "p": [
+          "OPD"
+        ]
+      },
+      "dx": [
+        "SEBORRHEIC DERMATITIS"
+      ],
+      "sev": [
+        "N/A"
+      ],
+      "ddx": [
+        "N/A"
+      ],
+      "icd": [
+        "N/A"
+      ],
+      "ord": {
+        "D": [
+          "-"
+        ],
+        "I": [
+          "-"
+        ],
+        "L": [
+          "-"
+        ],
+        "M": [
+          "* Ketoconazole 2% shampoo #3 Sig: Use to wash affected areas daily for 2 weeks. Leave on for 5–10 minutes before rinsing.",
+          "* Miconazole 2% cream #1 Sig: Apply to affected areas twice daily for 2 weeks.",
+          "* Hydrocortisone 1% cream #1 Sig: Apply to affected areas twice daily for 2 weeks.",
+          "* Cetirizine 10 mg/tab #14 Sig: Take 1 tablet once daily at bedtime as needed for itching.",
+          "* Mild soap: Use daily."
+        ],
+        "B": [
+          "-"
+        ],
+        "O": [
+          "-"
+        ]
+      },
+      "ped": {
+        "set": "-",
+        "D": [
+          "-"
+        ],
+        "I": [
+          "-"
+        ],
+        "L": [
+          "-"
+        ],
+        "M": [
+          "-"
+        ],
+        "B": [
+          "-"
+        ],
+        "O": [
+          "-"
+        ]
+      },
+      "dispo": [
+        "-"
+      ],
+      "home": [
+        "-"
+      ],
+      "bg": {
+        "b": "-",
+        "d": "-",
+        "e": "-"
+      },
+      "soap": {
+        "day": "-",
+        "s": [
+          "-"
+        ],
+        "o": [
+          "-"
+        ],
+        "a": [
+          "-"
+        ],
+        "p": [
+          "-"
+        ]
+      }
+    },
+    "skininf": {
+      "id": "skininf",
+      "t": "Scabies, tinea, pityriasis versicolor & lice",
+      "g": 13,
+      "tags": "scabies galis permethrin ivermectin tinea buni an-an pityriasis versicolor tinea capitis griseofulvin terbinafine clotrimazole ketoconazole pediculosis kuto head lice",
+      "gl": [
+        "WHO 2020 scabies",
+        "BAD guidelines",
+        "AAP 2022 head lice",
+        "Moonlighting review · 1.4.1"
+      ],
+      "set": "Outpatient.",
+      "danger": [
+        "Fever, spreading redness or pus → secondary bacterial infection (treat as SSTI).",
+        "Crusted (Norwegian) scabies or institutional outbreak → oral ivermectin and contact treatment; notify the facility.",
+        "Kerion (boggy scalp mass) → oral antifungal; do not incise."
+      ],
+      "first": [
+        "Confirm the diagnosis (burrows, KOH, Wood's lamp).",
+        "Look for secondary infection (impetigo).",
+        "Scabies or lice: treat all household contacts at the same time.",
+        "Tinea capitis needs oral therapy; topical alone fails.",
+        "Ask about prior steroid combinations and examine feet, nails, scalp and close contacts. A scalp dermatophyte infection requires systemic evaluation and therapy. Avoid steroid monotherapy for suspected tinea.",
+        "For scabies, plan simultaneous household treatment even for contacts without symptoms. Explain that itching may persist after treatment. Check for new burrows, untreated contacts or reinfestation before repeating therapy."
+      ],
+      "dx": [
+        "Scabies: mite infestation causing intensely itchy papules and burrows.",
+        "Tinea: dermatophyte infection of skin, scalp, nails. Pityriasis versicolor: Malassezia overgrowth.",
+        "Pediculosis capitis: head lice."
+      ],
+      "ord": {
+        "D": "Not applicable.",
+        "I": "Not applicable.",
+        "L": "Clinical; KOH microscopy for tinea if unclear; Wood's lamp optional.",
+        "M": [
+          "Scabies: permethrin 5% cream neck down (include scalp in infants), wash off after 8–14 h, repeat in 7 days; treat all household contacts at once; wash bedding hot or seal in bag 72 h. Alternative: ivermectin 200 mcg/kg PO day 1 and day 8 (not <15 kg or in pregnancy). Itch may last 2–4 weeks.",
+          "Tinea corporis/cruris/pedis- * Terbinafine 1% cream OR miconazole 2% cream #1 Sig: Apply to affected areas and extend up to 2 cm beyond the borders, twice daily for 2 weeks.",
+          "* Cetirizine 10 mg/tab #14 Sig: Take 1 tablet once daily at bedtime as needed for itching.",
+          "* Mild soap: Use daily.",
+          "* Mild emollient: Apply 3–4× daily.",
+          "Tinea capitis: oral therapy needed — griseofulvin microsize 20–25 mg/kg/day × 6–8 weeks with fatty food, or terbinafine (by weight) × 4 weeks; ketoconazole shampoo for household.",
+          "Pityriasis versicolor:",
+          "1. Ketoconazole 2% shampoo #1 Sig: Use to wash affected areas daily for 2 weeks. Leave on for 5–10 minutes before rinsing.",
+          "2. Miconazole 2% cream #1 (optional, per handout) Sig: Apply to affected areas twice daily for 2 weeks.",
+          "3. Cetirizine 10 mg/tab #14 Sig: Take 1 tablet once daily at bedtime as needed for itching.",
+          "Alternatives listed in the handout",
+          "* Terbinafine 1% cream twice daily for 1 week.",
+          "* Selenium sulfide 2.25% shampoo or 2.5% lotion daily for 1 week; leave on for 10 minutes.",
+          "* Fluconazole 300 mg orally once weekly for 2 weeks, or itraconazole 200 mg orally daily for 5 days, for selected cases.",
+          "Head lice: permethrin 1% lotion on washed, towel-dried hair for 10 min, then rinse; repeat on day 9; plus wet combing; treat affected contacts."
+        ],
+        "B": "Not applicable.",
+        "O": [
+          "Review in 2–4 weeks."
+        ]
+      },
+      "dispo": [
+        "Refer dermatology: crusted scabies, nail tinea, treatment failure."
+      ],
+      "bg": {
+        "b": "Close contact and crowding (scabies, lice); heat and humidity (tinea, PV — very common in PH).",
+        "c": [
+          "Scabies: itch worse at night; finger webs, wrists, waist, genitals; family members affected.",
+          "Tinea corporis: annular scaly plaque with active edge. Tinea capitis: scaly patches with hair loss (children). PV: hypo/hyperpigmented fine-scaling macules on trunk.",
+          "Lice: scalp itch; nits on hair shafts."
+        ],
+        "d": "All respond to correct treatment; reinfestation is common without treating contacts.",
+        "e": "Scabies: impetigo, post-streptococcal GN; crusted scabies in immunocompromised. Steroid misuse worsens tinea (tinea incognito)."
+      },
+      "soap": {
+        "day": "OPD follow-up (week 2)",
+        "s": "Itch better; whole family applied permethrin twice.",
+        "o": "Healing excoriated papules on finger webs and waist; no new burrows; no impetigo.",
+        "a": "Scabies, treated; post-scabietic itch.",
+        "p": [
+          "No further permethrin; cetirizine 10 mg HS for itch.",
+          "Emollient; return if new burrows after 4 weeks."
+        ]
+      },
+      "ref": [
+        "WHO: Scabies — public health and clinical management (2020)",
+        "British Association of Dermatologists guidelines (tinea capitis; scabies)",
+        "AAP clinical report: head lice (2022)",
+        "Moonlighting seminar · Top 10 Dermatologic Cases · 2024 edition · PDF 4–5",
+        [
+          "cdc.gov · Scabies, tinea, pityriasis versicolor & lice",
+          "https://www.cdc.gov/ringworm/treatment/index.html"
+        ],
+        "Moonlighting seminar · Top 10 Dermatologic Cases · 2024 edition · PDF 8–9",
+        [
+          "who.int · Scabies, tinea, pityriasis versicolor & lice",
+          "https://www.who.int/news-room/fact-sheets/detail/scabies"
+        ]
+      ],
+      "sev": [
+        "Crusted scabies (thick crusts, very contagious) or secondary bacterial infection need more than standard treatment.",
+        "Tinea capitis with kerion needs oral therapy."
+      ],
+      "ddx": [
+        "Scabies vs eczema, insect bites, papular urticaria.",
+        "Tinea vs eczema (nummular), psoriasis, pityriasis rosea (herald patch), PV vs vitiligo, post-inflammatory hypopigmentation."
+      ],
+      "icd": [
+        "B86 — Scabies",
+        "B35.4 — Tinea corporis",
+        "B35.6 — Tinea cruris",
+        "B35.3 — Tinea pedis",
+        "B35.0 — Tinea capitis",
+        "B36.0 — Pityriasis versicolor",
+        "B85.0 — Pediculosis capitis (head lice)"
+      ],
+      "home": [
+        "Scabies: treat everyone in the house on the same night; wash clothes, towels and bedding in hot water and sun-dry; seal items that cannot be washed in a plastic bag for 3 days.",
+        "Tinea: keep skin dry, dry between the toes, wear cotton; do not share towels, combs or slippers.",
+        "Lice: comb wet hair with a fine-tooth comb (suyod) every 3–4 days for 2 weeks; wash pillowcases.",
+        "Avoid: steroid creams on tinea (it spreads); kerosene or insecticide on the scalp."
+      ],
+      "sx": {
+        "s": [
+          "Scabies: intense itch, worse at night; family members itchy too.",
+          "Tinea: itchy ring-shaped rash. Pityriasis versicolor (an-an): pale or dark spots, mild itch. Lice: itchy scalp."
+        ],
+        "g": [
+          "Scabies: burrows and papules in finger webs, wrists, waist, genitals; nodules on genitals in men.",
+          "Tinea: annular scaly patch with active border and central clearing.",
+          "Versicolor: fine scaly hypo- or hyperpigmented macules on chest and back. Lice: nits stuck to the hair shafts."
+        ],
+        "p": [
+          "Infants with scabies: lesions on palms, soles and scalp."
+        ]
+      }
+    },
+    "ml_zoster": {
+      "id": "ml_zoster",
+      "t": "Herpes zoster · shingles",
+      "g": 13,
+      "tags": "shingles zona painful unilateral vesicles ophthalmic zoster moonlighting zoster",
+      "gl": [
+        "Moonlighting review · 1.4.1"
+      ],
+      "ref": [
+        "Moonlighting seminar · Top 10 Dermatologic Cases · 2024 edition · PDF 1–2",
+        [
+          "cdc.gov · Herpes zoster · shingles",
+          "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html"
+        ],
+        [
+          "nhs.uk · Herpes zoster · shingles",
+          "https://www.nhs.uk/conditions/shingles/"
+        ]
+      ],
+      "set": "Prompt assessment, especially early in the course.",
+      "danger": [
+        "Forehead, eyelid or nasal lesions, red or painful eye, visual change, ear vesicles with facial weakness, widespread rash, immunosuppression or neurologic symptoms."
+      ],
+      "first": [
+        "Map the distribution and onset. Examine the eyes, ears and cranial nerves when the face is involved.",
+        "Arrange urgent ophthalmic review for possible ocular involvement.",
+        "Remember: Start antivirals early, ideally within 72 hours. Ophthalmic involvement, immunocompromise, or severe disease warrants urgent evaluation."
+      ],
+      "sx": {
+        "s": [
+          "Burning pain or hypersensitivity may precede the eruption."
+        ],
+        "g": [
+          "Clusters of vesicles following a unilateral dermatome, usually respecting the midline."
+        ],
+        "p": []
+      },
+      "dx": [
+        "Dermatomal pain and grouped vesicles support zoster. Atypical eruptions may need laboratory confirmation."
+      ],
+      "sev": [
+        "Facial distribution, immunosuppression and involvement of multiple dermatomes increase the risk of complications."
+      ],
+      "ddx": [
+        "HSV, impetigo, contact dermatitis or a visceral cause of pain before the rash appears."
+      ],
+      "icd": [],
+      "ord": {
+        "D": [],
+        "I": [],
+        "L": [
+          "Clinical assessment is often sufficient. Consider lesion PCR if atypical. Check renal function when selecting antiviral therapy."
+        ],
+        "M": [
+          "1. Acyclovir 800 mg/tab #35 Sig: Take 1 tablet 5× daily for 7 days. OR",
+          "* Valacyclovir 500 mg/tab #42 Sig: Take 2 tablets 3× daily for 7 days.",
+          "2. Paracetamol 500 mg/tab #10 Sig: Take 1 tablet every 6 hours as needed for pain.",
+          "3. Vitamin B complex #14 Sig: Take 1 tablet once daily.",
+          "4. Vitamin C + Zinc #7 Sig: Take 1 tablet once daily.",
+          "Mild soap: Use for bathing.",
+          "Non-pharmacologic",
+          "1. Normal saline (NSS) compress on erosions for 20 minutes twice daily.",
+          "2. Rest, hydration, isolation, and mild emollients.",
+          "3. Consider additional analgesia for severe pain."
+        ],
+        "B": [],
+        "O": [
+          "Remember: Start antivirals early, ideally within 72 hours. Ophthalmic involvement, immunocompromise, or severe disease warrants urgent evaluation."
+        ]
+      },
+      "dispo": [
+        "Same-day specialist assessment for high-risk sites or hosts. Emergency care for dissemination or neurologic compromise."
+      ],
+      "home": [
+        "Avoid direct lesion contact with susceptible pregnant people, newborns and immunocompromised contacts until crusted."
+      ],
+      "bg": {
+        "b": "",
+        "d": "",
+        "e": ""
+      },
+      "soap": {
+        "day": "Initial assessment",
+        "s": [
+          "Burning forehead pain with new skin lesions."
+        ],
+        "o": [
+          "Unilateral vesicles near the eye."
+        ],
+        "a": [
+          "Suspected ophthalmic zoster."
+        ],
+        "p": [
+          "Prompt antiviral assessment and urgent ophthalmology review."
+        ]
+      }
+    },
+    "ssti": {
+      "id": "ssti",
+      "t": "Cellulitis & skin and soft tissue infections",
+      "g": 3,
+      "tags": "cellulitis erysipelas abscess furuncle impetigo incision and drainage cefalexin cloxacillin co-trimoxazole clindamycin necrotizing fasciitis diabetic foot",
+      "gl": [
+        "IDSA 2014 SSTI",
+        "Moonlighting review · 1.4.1"
+      ],
+      "set": "Outpatient for mild. Admit if systemic signs, rapid spread, failed oral therapy, immunocompromised, or necrotizing infection.",
+      "danger": [
+        "Rapid spread, bullae, severe pain, hypotension (necrotizing infection).",
+        "Remember: A drainable abscess often requires incision and drainage. Assess severity and MRSA risk before selecting antibiotics."
+      ],
+      "first": [
+        "Look for necrotizing infection: pain out of proportion, rapid spread, bullae, crepitus, hypotension → urgent surgery.",
+        "Mark the margin of redness; check for abscess (incise and drain).",
+        "Start antibiotic by severity and MRSA risk (see M).",
+        "Elevate the limb; treat tinea between the toes; check CBG.",
+        "Distinguish expanding nonpurulent erythema from a focal drainable collection. Document the border, pain, speed of spread and systemic features. Escalate pain out of proportion or rapid progression urgently."
+      ],
+      "dx": "Bacterial infections of the skin and subcutaneous tissue: impetigo (superficial), cellulitis/erysipelas (spreading, non-purulent), abscess (pus collection), necrotizing infection (deep, rapidly fatal).",
+      "ord": {
+        "D": "Regular diet.",
+        "I": "Septic: see Sepsis. Dehydrated: PNSS 25–30 mL/kg/day until drinking. Otherwise heplock.",
+        "L": [
+          "Usually clinical. Pus culture for abscess. CBC, glucose, creatinine if systemic signs.",
+          "X-ray if gas or bone involvement suspected; CK and lactate if necrotizing infection suspected."
+        ],
+        "M": [
+          "Impetigo, mild cellulitis, mild diabetic foot, recurrent boils: see the OPD tab.",
+          "Cellulitis with systemic signs: cefazolin 1–2 g IV q8h (not in stock: cloxacillin 1–2 g IV q6h or ceftriaxone 2 g IV OD); switch to cefalexin 500 mg PO QID when improving; total 5–7 days (longer if slow).",
+          "MRSA risk or purulent: add co-trimoxazole 800/160 mg (DS) 1–2 tabs PO BID or clindamycin [Dalacin C] 300–450 mg PO TID × 5–7 days.",
+          "Abscess: incision and drainage. Add co-trimoxazole DS 1–2 tabs PO BID or clindamycin 300–450 mg PO TID × 5–7 days if >2 cm with cellulitis, systemic signs, immunocompromised, face/hand, or very young/old.",
+          "Necrotizing infection: emergency surgery + piperacillin-tazobactam 4.5 g IV q6h + vancomycin 25 mg/kg IV load then 15 mg/kg q12h + clindamycin 600–900 mg IV q8h — until no more debridement is needed and the patient is stable."
+        ],
+        "B": "Not routinely needed.",
+        "O": [
+          "Mark the edge of redness with a pen; check daily.",
+          "Oxygen: if SpO2 <94%.",
+          "Wound care; glucose control in diabetics."
+        ]
+      },
+      "ped": {
+        "D": "Regular diet.",
+        "I": "Maintenance if admitted.",
+        "L": "As adult.",
+        "M": [
+          "Cefalexin 25–50 mg/kg/day ÷ QID (max 500 mg/dose).",
+          "MRSA risk (age ≥2 months): co-trimoxazole TMP 4–6 mg/kg PO BID (max 320 mg TMP/dose) × 5–7 days.",
+          "Clindamycin 10–13 mg/kg PO/IV q8h (max 450 mg PO, 600 mg IV per dose) × 5–7 days.",
+          "Impetigo: mupirocin TID × 5 days."
+        ],
+        "B": "Not applicable.",
+        "O": [
+          "Mark borders.",
+          "Keep nails short; daily bathing; separate towels."
+        ],
+        "set": "Outpatient; admit if toxic, periorbital/orbital cellulitis, or failed oral therapy."
+      },
+      "dispo": [
+        "Refer surgery: necrotizing infection, large abscess, hand infection; ophthalmology for periorbital/orbital cellulitis."
+      ],
+      "bg": {
+        "b": "Streptococcus pyogenes (non-purulent cellulitis, impetigo), Staphylococcus aureus incl. MRSA (abscess, purulent cellulitis). Risks: skin breaks, tinea pedis, edema, diabetes, obesity.",
+        "c": [
+          "Impetigo: honey-crusted lesions. Cellulitis: warm, red, tender, spreading skin; erysipelas has raised sharp borders. Abscess: fluctuant, tender, may drain pus.",
+          "Necrotizing infection: pain out of proportion, rapid spread, bullae, crepitus, gray skin, anesthesia, shock."
+        ],
+        "d": "Most cellulitis improves in 48–72 h; redness may spread in the first 24 h even with correct treatment. Recurrence is common with lymphedema or tinea pedis.",
+        "e": "Sepsis, abscess, necrotizing fasciitis, osteomyelitis, post-streptococcal glomerulonephritis (impetigo), recurrent cellulitis."
+      },
+      "soap": {
+        "day": "hospital day 2",
+        "s": "Leg pain less; can walk to bathroom.",
+        "o": "T 37.3 °C (from 38.6). Redness 2 cm inside the pen mark. Interdigital tinea right foot. Glucose 168.",
+        "a": "Right leg cellulitis with tinea pedis portal; type 2 DM; improving.",
+        "p": [
+          "Shift cefazolin to oral cefalexin 500 mg QID to complete 5–7 days.",
+          "Topical clotrimazole for tinea; leg elevation.",
+          "Glucose control; discharge tomorrow."
+        ]
+      },
+      "ref": [
+        "IDSA 2014 SSTI guideline (Clin Infect Dis 2014;59:e10)",
+        "Moonlighting seminar · Top 10 Dermatologic Cases · 2024 edition · PDF 2–3",
+        [
+          "cdc.gov · Cellulitis & skin and soft tissue infections",
+          "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+        ],
+        [
+          "merckmanuals.com · Cellulitis & skin and soft tissue infections",
+          "https://www.merckmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-cleanse-irrigate-debride-and-dress-wounds"
+        ],
+        [
+          "IDSA · skin infections",
+          "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
+        ]
+      ],
+      "sev": [
+        "IDSA: mild (local) · moderate (systemic signs) · severe (SIRS, failed oral treatment, immunosuppressed, deep infection).",
+        "Necrotizing infection = surgical emergency (LRINEC helps, does not exclude)."
+      ],
+      "ddx": [
+        "DVT, gout, contact dermatitis, venous stasis dermatitis.",
+        "Erysipelas vs abscess (ultrasound), insect-bite reaction, herpes zoster (early)."
+      ],
+      "brMain": "Admitted",
+      "br": [
+        {
+          "k": "OPD",
+          "t": "OPD — mild",
+          "D": "Regular.",
+          "I": "None.",
+          "L": "CBG; pus culture if drained.",
+          "M": [
+            "Cephalexin 500 mg/cap #28 — nonpurulent cellulitis Sig: Take 1 capsule every 6 hours for 7 days.",
+            "Cloxacillin 500 mg/cap #28 — purulent infection in the handout Sig: Take 1 capsule every 6 hours for 7 days.",
+            "Clindamycin 300 mg/cap #28 — indicated in the handout for suspected MRSA or diabetes Sig: Take 1 capsule every 6 hours for 7 days.",
+            "* Paracetamol 500 mg/tab #10 Sig: Take 1 tablet every 4 hours as needed for fever above 37.8°C."
+          ],
+          "O": [
+            "* Warm compress for 10–15 minutes, 3–4× daily.",
+            "* Elevate the affected leg.",
+            "* Identify and treat entry points, such as tinea pedis, toe-web intertrigo, or ulcers.",
+            "* Mild soap and emollients."
+          ],
+          "B": "Not applicable."
+        }
+      ],
+      "icd": [
+        "L03.1 — Cellulitis of other parts of limb",
+        "L03.9 — Cellulitis, unspecified",
+        "L02.9 — Cutaneous abscess, furuncle and carbuncle, unspecified",
+        "L01.0 — Impetigo",
+        "M72.6 — Necrotizing fasciitis"
+      ],
+      "home": [
+        "Raise the affected arm or leg above heart level to reduce swelling.",
+        "Mark the edge of the redness with a pen; come back if it spreads past the line, or with fever.",
+        "Warm compress on boils 3–4 times a day to help them drain; cover draining boils with a clean dressing.",
+        "Wash hands; use your own towel; for repeated boils, wash clothes and bedding in hot water.",
+        "Treat cracked skin between the toes (athlete's foot) to prevent repeat cellulitis.",
+        "Avoid: squeezing boils; putting leaves, coffee grounds, toothpaste or kerosene on wounds."
+      ],
+      "sx": {
+        "s": [
+          "Red, painful, warm, swollen skin that spreads; fever.",
+          "Abscess/boil: painful lump with pus."
+        ],
+        "g": [
+          "Cellulitis: spreading erythema with poorly defined edge, warmth, tenderness, edema.",
+          "Abscess: fluctuant, tender swelling; furuncle around a hair follicle.",
+          "Necrotizing infection: pain out of proportion, rapid spread, bullae, skin gray or numb, crepitus, toxic patient."
+        ],
+        "p": [
+          "Diabetes: check the feet; infection can be deep with few signs."
+        ]
+      }
+    },
+    "ml_impetigo": {
+      "id": "ml_impetigo",
+      "t": "Impetigo · crusted and bullous lesions",
+      "g": 13,
+      "tags": "honey crust superficial bacterial skin infection mamaso moonlighting impetigo",
+      "gl": [
+        "Moonlighting review · 1.4.1"
+      ],
+      "ref": [
+        "Moonlighting seminar · Top 10 Dermatologic Cases · 2024 edition · PDF 3–4",
+        [
+          "cdc.gov · Impetigo · crusted and bullous lesions",
+          "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+        ]
+      ],
+      "set": "Outpatient care if localized and well.",
+      "danger": [
+        "Young infant with bullae, rapidly spreading redness, severe pain, systemic illness, widespread peeling or mucosal involvement."
+      ],
+      "first": [
+        "Inspect distribution and extent. Check for underlying eczema, scabies or trauma and assess household spread."
+      ],
+      "sx": {
+        "s": [
+          "Itchy sores that break and crust, often on the face or exposed limbs."
+        ],
+        "g": [
+          "Superficial erosions with golden crust or fragile blisters."
+        ],
+        "p": []
+      },
+      "dx": [
+        "Typical nonbullous lesions can involve group A streptococci or S. aureus. Appearance alone cannot specify the organism."
+      ],
+      "sev": [
+        "Location, bullae, lesion number and systemic findings influence disposition and choice of therapy."
+      ],
+      "ddx": [
+        "HSV, eczema herpeticum, contact dermatitis, cellulitis."
+      ],
+      "icd": [],
+      "ord": {
+        "D": [],
+        "I": [],
+        "L": [
+          "Usually clinical. Consider lesion culture for recurrent disease, outbreaks or treatment failure."
+        ],
+        "M": [
+          "Sample 15kg child",
+          "Cephalexin 250 mg/5 mL suspension #1 Sig: Give 2.5 mL every 8 hours for 7 days. OR",
+          "Cloxacillin 250 mg/5 mL suspension #1 Sig: Give 2 mL every 6 hours for 7 days.",
+          "Mild soap: Use daily.",
+          "Mild emollient: Apply 3–4× daily.",
+          "NSS compress on crusts and erosions for 20 minutes twice daily.",
+          "If recurrent: Mupirocin 2% ointment to the anterior nares twice daily for 5–7 days for decolonization."
+        ],
+        "B": [],
+        "O": [
+          "Maintain hand hygiene, trim nails, avoid close contact while contagious, and assess for scabies or other contributing conditions."
+        ]
+      },
+      "dispo": [
+        "Escalate systemic disease or extensive blistering. Reassess worsening or nonresponsive lesions."
+      ],
+      "home": [
+        "Do not share towels. Seek assessment for swelling, dark urine, fever or increasing pain."
+      ],
+      "bg": {
+        "b": "",
+        "d": "",
+        "e": ""
+      },
+      "soap": {
+        "day": "Initial assessment",
+        "s": [
+          "Several new sores around nose."
+        ],
+        "o": [
+          "Localized golden crust and no systemic illness."
+        ],
+        "a": [
+          "Likely nonbullous impetigo."
+        ],
+        "p": [
+          "Assess extent, choose local therapy and review hygiene."
+        ]
+      }
+    },
+    "urticaria": {
+      "id": "urticaria",
+      "t": "Urticaria, angioedema & allergic skin reactions",
+      "g": 13,
+      "tags": "urticaria hives pantal angioedema hypersensitivity reaction drug allergy food allergy cetirizine loratadine fexofenadine levocetirizine bilastine prednisone ACE inhibitor angioedema omalizumab",
+      "gl": [
+        "EAACI/GA²LEN/EuroGuiDerm/APAAACI 2022 (urticaria)",
+        "Moonlighting review · 1.4.1"
+      ],
+      "set": "Outpatient. ER if angioedema of tongue/throat, wheeze, hypotension, or GI symptoms (treat as anaphylaxis).",
+      "danger": [
+        "Emergency: Wheals accompanied by tongue/throat swelling, difficulty breathing, hypotension, or collapse may indicate anaphylaxis. Give IM epinephrine promptly and arrange emergency care."
+      ],
+      "first": [
+        "Look for anaphylaxis signs (throat swelling, stridor, wheeze, hypotension, vomiting) → IM epinephrine now.",
+        "Angioedema without urticaria: think of ACE inhibitor or hereditary angioedema (epinephrine may not work).",
+        "Start a non-sedating antihistamine.",
+        "Find and avoid the trigger.",
+        "Time one individual wheal. A fixed painful lesion lasting beyond a day or leaving bruising needs evaluation for an alternative diagnosis. Check airway and circulation before treating isolated itch."
+      ],
+      "dx": "Itchy transient wheals (each lasts <24 h) with or without angioedema (deeper swelling of lips, eyelids, hands). Acute: <6 weeks. Chronic: ≥6 weeks (spontaneous or inducible — pressure, cold, heat, sun, exercise).",
+      "ord": {
+        "D": "Regular diet; avoid only a clearly identified food trigger (no routine 'hypoallergenic' diet).",
+        "I": "Not routinely needed (see Anaphylaxis if systemic signs).",
+        "L": [
+          "Acute: no tests needed.",
+          "Chronic: CBC with differential, ESR or CRP; TSH and anti-TPO if history suggests; C4 if recurrent angioedema without wheals."
+        ],
+        "M": [
+          "1. Second-generation H1 antihistamine daily: cetirizine 10 mg, loratadine 10 mg, levocetirizine 5 mg, fexofenadine [Telfast] 180 mg, desloratadine 5 mg, or bilastine [Bilaxten] 20 mg (empty stomach).",
+          "Not controlled after 2–4 weeks: up to 4× the standard dose of the same drug, e.g. cetirizine 10 mg BID → 20 mg BID; reassess in 2–4 weeks; still not controlled → omalizumab (specialist).",
+          "2. Mometasone furoate 0.1% cream #1  Sig: Apply to wheals once daily for 2 weeks.",
+          "If chronic spontaneous urticaria (>6 weeks):",
+          "* Consider CBC and CRP/ESR, with additional tests guided by the history and examination.",
+          "* Keep a diary of possible triggers.",
+          "Itch disturbs sleep (short term only, ≤1 week): hydroxyzine 10–25 mg PO HS or diphenhydramine 25–50 mg PO HS — sedating, not first line, avoid in older adults.",
+          "Severe acute flare: prednisone 0.5–1 mg/kg (max 40–50 mg) OD × 3–7 days (≤10 days).",
+          "Do not use fixed betamethasone + dexchlorpheniramine tablets [Celestamine] routinely (hidden steroid exposure).",
+          "⚠️ Tongue/throat swelling, wheeze or low BP = anaphylaxis: epinephrine 0.5 mg IM now — see Anaphylaxis.",
+          "Stop the culprit drug (NSAID, antibiotic). ACE-inhibitor angioedema: stop the ACE inhibitor permanently; switch class (ARB with caution)."
+        ],
+        "B": "Not applicable.",
+        "O": [
+          "Airway, voice, RR, BP if angioedema.",
+          "Oxygen: only if wheeze or airway involvement (treat as anaphylaxis).",
+          "Teach: avoid triggers, take antihistamine daily (not only when itchy) during the flare."
+        ]
+      },
+      "ped": {
+        "D": "Regular diet; avoid a proven trigger only.",
+        "I": "Not routinely needed.",
+        "L": "Acute: none.",
+        "M": [
+          "Cetirizine (dosed by age band, not by weight): 6–23 months 2.5 mg OD; 2–5 y 2.5 mg BID or 5 mg OD; ≥6 y 5–10 mg OD. Loratadine: 2–5 y 5 mg OD; ≥6 y 10 mg OD.",
+          "Avoid diphenhydramine and other first-generation antihistamines under 2 years.",
+          "Severe flare: prednisolone 1 mg/kg/day (max 40 mg) × 3–5 days."
+        ],
+        "B": "Not applicable.",
+        "O": [
+          "As adult.",
+          "Oxygen: if needed.",
+          "Refer pediatric allergy for recurrent or chronic cases."
+        ],
+        "set": "As adult."
+      },
+      "dispo": [
+        "Refer allergy/dermatology: chronic urticaria not controlled on 4× antihistamine (omalizumab), urticarial vasculitis, recurrent angioedema without wheals, suspected drug allergy needing testing."
+      ],
+      "bg": {
+        "b": [
+          "Acute: viral infections (most common in children), drugs (NSAIDs, antibiotics), foods (shellfish, eggs, peanuts), insect stings, contact (latex).",
+          "Chronic: mostly spontaneous/autoimmune; thyroid autoimmunity; NSAIDs worsen it.",
+          "Angioedema WITHOUT wheals: ACE inhibitors, hereditary or acquired C1-inhibitor deficiency (bradykinin — antihistamines and steroids do not work)."
+        ],
+        "c": [
+          "Raised pale-red itchy wheals that move around; dermographism; swelling of lips/eyelids.",
+          "Red flags: throat tightness, hoarseness, wheeze, vomiting, dizziness/hypotension (anaphylaxis); single lesions lasting >24 h with burning or bruising (urticarial vasculitis)."
+        ],
+        "d": "Acute urticaria settles in days to weeks. Chronic urticaria lasts months to years; about half remit within 5 years.",
+        "e": "Anaphylaxis, airway angioedema, poor sleep and quality of life; steroid side effects from repeated courses."
+      },
+      "soap": {
+        "day": "OPD follow-up (week 3)",
+        "s": "Hives every day for 3 weeks, worse at night. No lip swelling or breathing problems. Took ibuprofen for headache.",
+        "o": "Scattered wheals on trunk and arms, dermographism positive. No angioedema. VS normal.",
+        "a": "Acute spontaneous urticaria, not controlled on cetirizine 10 mg; possible NSAID aggravation.",
+        "p": [
+          "Increase cetirizine to 10 mg BID (2×); stop NSAIDs — use paracetamol.",
+          "Prednisone 30 mg OD × 5 days for the flare.",
+          "If still present at 6 weeks: CBC, CRP, TSH; consider 4× dose."
+        ]
+      },
+      "ref": [
+        "EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for urticaria (Allergy 2022)",
+        "Moonlighting seminar · Top 10 Dermatologic Cases · 2024 edition · PDF 10–11",
+        [
+          "dermnetnz.org · Urticaria, angioedema & allergic skin reactions",
+          "https://dermnetnz.org/topics/urticaria-an-overview"
+        ],
+        [
+          "resus.org.uk · Urticaria, angioedema & allergic skin reactions",
+          "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf"
+        ]
+      ],
+      "sev": [
+        "Acute (<6 weeks) vs chronic (≥6 weeks).",
+        "Anaphylaxis (any airway, breathing or circulation sign) → epinephrine."
+      ],
+      "ddx": [
+        "Urticarial vasculitis (lesions >24 h, bruising, pain).",
+        "ACE inhibitor or hereditary angioedema (no hives).",
+        "Drug eruption, insect bites, viral exanthem, erythema multiforme (target lesions)."
+      ],
+      "icd": [
+        "L50.9 — Urticaria, unspecified",
+        "L50.0 — Allergic urticaria",
+        "T78.3 — Angioneurotic oedema"
+      ],
+      "home": [
+        "Cool showers or cool compresses; loose cotton clothes.",
+        "Find and avoid the trigger; keep a food and drug diary.",
+        "Avoid: hot baths, alcohol and NSAIDs while hives are active.",
+        "Throat swelling, breathing difficulty or fainting → ER at once."
+      ],
+      "sx": {
+        "s": [
+          "Itchy wheals that come and go within 24 h; swelling of lips, eyelids, hands (angioedema).",
+          "Ask: new food, drug, sting, infection."
+        ],
+        "g": [
+          "Raised pale-centered wheals with red flare; blanch on pressure.",
+          "Angioedema: deeper swelling, less itchy.",
+          "Danger: stridor, wheeze, hypotension (anaphylaxis). Wheals lasting >24 h with bruising: urticarial vasculitis."
+        ],
+        "p": [
+          "ACE inhibitor angioedema: no wheals, no itch."
+        ]
+      }
+    }
+  }
 }
