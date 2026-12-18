@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "revision": "2026-12-18T03:35:41.074Z",
+  "revision": "2026-12-18T04:19:34.035Z",
   "changes": {
     "ml_insect": {
       "id": "ml_insect",
@@ -828,6 +828,221 @@
         ],
         "p": [
           "ACE inhibitor angioedema: no wheals, no itch."
+        ]
+      }
+    },
+    "cap": {
+      "id": "cap",
+      "t": "Community-acquired pneumonia",
+      "g": 1,
+      "tags": "CAP pneumonia pCAP amoxicillin azithromycin ceftriaxone levofloxacin ampicillin-sulbactam penicillin ampicillin fast breathing chest indrawing",
+      "gl": [
+        "PH CAP CPG 2016 (adult)",
+        "SCCM 2024 steroids",
+        "PH pCAP CPG",
+        "WHO 2024 child pneumonia",
+        "Moonlighting review · 1.4.1"
+      ],
+      "set": "Low risk: OPD. Moderate risk: ward. High risk: ICU.",
+      "danger": [
+        "SpO2 <92%, RR ≥30, confusion, hypotension."
+      ],
+      "first": [
+        "Adult CAP only — assess respiratory rate, oxygenation, BP, mental state, comorbidity and support at home. Use the applicable Philippine severity pathway and clinical judgment for site of care.",
+        "O2 if SpO2 <92%.",
+        "Moderate or high risk: blood cultures and sputum Gram stain/culture before the first antibiotic — but give it within 1 h if septic.",
+        "CXR, CBC, CBG, creatinine; consider TB, influenza, dengue and leptospirosis by exposure.",
+        "Pediatric triage follows the Philippine PCAP pathway. Check feeding, hypoxemia, retractions, grunting, mental state, age and comorbidity. Never apply adult CURB-65 to a child.",
+        "For adult CAP, record prior respiratory isolates, recent hospitalization and antibiotic exposure. Verify local susceptibility, set a response review and narrow therapy when results permit."
+      ],
+      "dx": "Acute infection of the lung parenchyma acquired outside the hospital, with a new infiltrate on CXR.",
+      "ord": {
+        "D": "Soft diet as tolerated; NPO if aspiration risk until swallow check.",
+        "I": "Septic or hypotensive: see Sepsis. Dehydrated: PLR or PNSS 500 mL bolus, then 25–30 mL/kg/day until drinking. Euvolemic and drinking: heplock. Reassess daily.",
+        "L": [
+          "CXR PA-lateral, CBC, SpO2; creatinine, glucose, electrolytes.",
+          "Moderate–high risk: 2 blood cultures, sputum Gram stain and culture, ABG if hypoxic.",
+          "Sputum Xpert if cough ≥2 weeks or cavity; influenza/COVID test if available."
+        ],
+        "M": [
+          "Low risk: see the OPD tab.",
+          "MODERATE: ceftriaxone [Rocephin] 2 g IV OD (or ampicillin-sulbactam [Unasyn] 1.5–3 g IV q6h) + azithromycin 500 mg IV/PO OD × 3 days; OR levofloxacin 750 mg IV OD. Switch to oral when stable; total 5–7 days.",
+          "HIGH: ceftriaxone 2 g IV OD + azithromycin 500 mg IV OD (or levofloxacin 750 mg IV OD). Pseudomonas risk: piperacillin-tazobactam [Tazocin] 4.5 g IV q6h or cefepime 2 g IV q8h + azithromycin or levofloxacin. Usually 7 days.",
+          "Severe CAP (ICU/high risk needing O2 support): hydrocortisone 200 mg/day IV (50 mg q6h) × 4–7 days, then taper (CAPE COD; SCCM 2024). Not for influenza pneumonia, aspiration, or immunosuppressed patients.",
+          "Duration at least 5 days and afebrile 48–72 h. Switch to oral when stable.",
+          "Not needed: mucolytics, vitamin C/zinc (no benefit in treating pneumonia), and routine fluoroquinolones for low-risk CAP (reserve them; they can mask TB)."
+        ],
+        "B": "Not routinely needed.",
+        "O": [
+          "VS and SpO2 q4h (q1h if moderate–high risk); I&O.",
+          "Oxygen: nasal cannula/face mask to SpO2 ≥94% (88–92% in COPD). HFNC or NIV for respiratory failure; intubate if failing.",
+          "Semi-upright position; early mobilization; chest physiotherapy.",
+          "Pneumococcal and influenza vaccines at discharge; stop smoking."
+        ]
+      },
+      "ped": {
+        "D": "Continue breastfeeding/feeding; small frequent feeds.",
+        "I": "Maintenance (4-2-1) at 2/3 if unable to drink; watch for SIADH.",
+        "L": "CXR if moderate–high risk or not improving; CBC; blood culture if pCAP C/D.",
+        "M": [
+          "Fast breathing: RR ≥60 (<2 mo), ≥50 (2–12 mo), ≥40 (1–5 y), >30 (>5 y).",
+          "pCAP A/B: amoxicillin 40–50 mg/kg/day PO ÷ TID (max 1 g/dose) — WHO uses 80–90 mg/kg/day ÷ BID; WHO 2024: 3 days for fast breathing, 5 days for chest indrawing.",
+          "Penicillin allergy/atypical: azithromycin 10 mg/kg PO OD (max 500 mg) × 3 days.",
+          "pCAP C (severe): Hib vaccine complete — penicillin G 50,000 U/kg IV q6h (= 200,000 U/kg/day; max 4 million U/dose); none, incomplete or unknown — ampicillin 50 mg/kg IV q6h (= 200 mg/kg/day; max 2 g/dose) (PH PCAP CPG 2021). Switch to oral amoxicillin when improving; total 7 days.",
+          "pCAP D or age <3 months: refer to a hospital with PICU.",
+          "Zinc does not help treat pneumonia (WHO) — give zinc for diarrhea or deficiency only."
+        ],
+        "B": "Not routinely needed.",
+        "O": [
+          "RR, HR, SpO2, chest indrawing q2–4h.",
+          "Oxygen: nasal cannula to SpO2 ≥92%.",
+          "Complete PCV/Hib vaccines; teach danger signs.",
+          "Watch out for: SpO2 <92%, grunting, inability to feed, convulsions, lethargy."
+        ],
+        "set": "pCAP A/B (minimal/low risk): OPD. pCAP C (moderate): ward. pCAP D (high): PICU/referral.",
+        "tabs": [
+          {
+            "k": "OPD",
+            "t": "pCAP A/B (minimal/low risk)",
+            "o": {
+              "D": "Continue breastfeeding/feeding; small frequent feeds.",
+              "L": "CXR if moderate–high risk or not improving; CBC; blood culture if pCAP C/D.",
+              "M": [
+                "Fast breathing: RR ≥60 (<2 mo), ≥50 (2–12 mo), ≥40 (1–5 y), >30 (>5 y).",
+                "pCAP A/B: amoxicillin 40–50 mg/kg/day PO ÷ TID (max 1 g/dose) — WHO uses 80–90 mg/kg/day ÷ BID; WHO 2024: 3 days for fast breathing, 5 days for chest indrawing.",
+                "Penicillin allergy/atypical: azithromycin 10 mg/kg PO OD (max 500 mg) × 3 days.",
+                "pCAP D or age <3 months: refer to a hospital with PICU.",
+                "Zinc does not help treat pneumonia (WHO) — give zinc for diarrhea or deficiency only."
+              ],
+              "B": "Not routinely needed.",
+              "O": [
+                "Complete PCV/Hib vaccines; teach danger signs.",
+                "Watch out for: SpO2 <92%, grunting, inability to feed, convulsions, lethargy."
+              ]
+            }
+          },
+          {
+            "k": "Admitted",
+            "t": "pCAP C (moderate): ward · pCAP D: refer",
+            "o": {
+              "D": "Continue breastfeeding/feeding; small frequent feeds.",
+              "I": "Maintenance (4-2-1) at 2/3 if unable to drink; watch for SIADH.",
+              "L": "CXR if moderate–high risk or not improving; CBC; blood culture if pCAP C/D.",
+              "M": [
+                "Fast breathing: RR ≥60 (<2 mo), ≥50 (2–12 mo), ≥40 (1–5 y), >30 (>5 y).",
+                "Penicillin allergy/atypical: azithromycin 10 mg/kg PO OD (max 500 mg) × 3 days.",
+                "pCAP C (severe): Hib vaccine complete — penicillin G 50,000 U/kg IV q6h (= 200,000 U/kg/day; max 4 million U/dose); none, incomplete or unknown — ampicillin 50 mg/kg IV q6h (= 200 mg/kg/day; max 2 g/dose) (PH PCAP CPG 2021). Switch to oral amoxicillin when improving; total 7 days.",
+                "pCAP D or age <3 months: refer to a hospital with PICU.",
+                "Zinc does not help treat pneumonia (WHO) — give zinc for diarrhea or deficiency only."
+              ],
+              "B": "Not routinely needed.",
+              "O": [
+                "RR, HR, SpO2, chest indrawing q2–4h.",
+                "Oxygen: nasal cannula to SpO2 ≥92%.",
+                "Complete PCV/Hib vaccines; teach danger signs.",
+                "Watch out for: SpO2 <92%, grunting, inability to feed, convulsions, lethargy."
+              ]
+            }
+          }
+        ]
+      },
+      "dispo": [
+        "Refer: ICU for high risk; pulmonology for slow resolution."
+      ],
+      "bg": {
+        "b": "Streptococcus pneumoniae (most common), Haemophilus influenzae, Mycoplasma, Chlamydophila, Legionella, viruses (influenza, RSV, SARS-CoV-2), Staphylococcus aureus, Klebsiella (alcoholics, diabetics), aspiration anaerobes.",
+        "c": [
+          "Cough, fever, dyspnea, pleuritic chest pain; crackles, bronchial breath sounds.",
+          "PH adult risk: LOW — RR <30, HR <125, T 36–40 °C, SBP ≥90/DBP >60, no altered sensorium or aspiration, stable comorbids, localized infiltrate. MODERATE — any of RR ≥30, HR ≥125, T ≥40 or <36, SBP <90 or DBP ≤60, acute confusion, aspiration, decompensated comorbid, multilobar infiltrate, effusion, abscess. HIGH — sepsis/septic shock or need for ventilation."
+        ],
+        "d": "Fever usually settles in 2–4 days with correct antibiotics. CXR may take 6–12 weeks to clear.",
+        "e": "Parapneumonic effusion, empyema, lung abscess, sepsis, ARDS, respiratory failure, death."
+      },
+      "soap": {
+        "day": "hospital day 3",
+        "s": "Fever last 36 h ago. Less cough; eating half of meals.",
+        "o": "T 37.1 °C, RR 20, HR 88, BP 120/80, SpO2 96% room air. Crackles right base less. WBC 11 (from 18).",
+        "a": "CAP, moderate risk (RR 32, multilobar on admission), clinically stable.",
+        "p": [
+          "Switch ceftriaxone to cefuroxime 500 mg BID + azithromycin to complete 5–7 days.",
+          "Discharge tomorrow if stable 24 h.",
+          "Pneumococcal and influenza vaccines; follow-up CXR in 6 weeks (smoker, age 58)."
+        ]
+      },
+      "ref": [
+        "Philippine CPG on CAP in adults, 2016 update (PSMID/PCCP/PAFP)",
+        "PPS/PAPP CPG on pediatric CAP",
+        "WHO guideline on pneumonia and diarrhoea in children (2024)",
+        "Moonlighting seminar · Getting Ready for Pediatrics · PDF 7–8",
+        [
+          "pps.org.ph · Community-acquired pneumonia",
+          "https://pps.org.ph/wp-content/uploads/2024/01/1.-2021-PCAP-CPG-PAPP-PIDSP.pdf"
+        ],
+        "Moonlighting seminar · IM for Moonlighters · PDF 2–4",
+        [
+          "psmid.org · Community-acquired pneumonia",
+          "https://psmid.org/cpg-management-and-prevention-of-adult-community-acquired-pneumonia/"
+        ],
+        [
+          "psmid.org · Community-acquired pneumonia",
+          "https://www.psmid.org/wp-content/uploads/2021/12/2020-Community-Acquired-Pneumonia-Clinical-Practice-Guidelines.pdf"
+        ],
+        [
+          "PH CAP 2020 · treatment table",
+          "https://www.psmid.org/wp-content/uploads/2021/12/2020-Community-Acquired-Pneumonia-Clinical-Practice-Guidelines.pdf#page=6"
+        ]
+      ],
+      "sev": [
+        "PH CAP 2016: low risk (stable vitals, no comorbid decompensation) → OPD; moderate (RR ≥30, HR ≥125, T ≥40 or ≤36, SpO2 <95%, decompensated comorbid) → ward; high (severe sepsis, septic shock, need for ventilation) → ICU.",
+        "CURB-65: 0–1 OPD · 2 admit · ≥3 severe."
+      ],
+      "ddx": [
+        "TB, influenza/COVID-19, dengue, leptospirosis (exposure history).",
+        "AHF, PE, lung cancer with obstruction, aspiration."
+      ],
+      "brMain": "Admitted (moderate / high risk)",
+      "br": [
+        {
+          "k": "OPD",
+          "t": "OPD — low risk",
+          "D": "Regular; oral fluids.",
+          "I": "None.",
+          "L": "CXR if the diagnosis is unclear (not needed to start treatment); Xpert if cough ≥2 weeks.",
+          "M": [
+            "[[table]]SEVERITY | MEDS ;; Low-risk CAP without comorbidities | Amoxicillin 1 g PO\tTID\tMinimum 5 days OR[[br]]Clarithromycin 500 mg\tPO\tBID\tMinimum 5 days OR[[br]]Azithromycin\t500 mg\tPO\tOD\tMinimum 5 days ;; Low-risk CAP with stable comorbidities | Co-amoxiclav\t500 mg + 125 mg\tPO\tTID OR[[br]]Co-amoxiclav\t875 mg + 125 mg\tPO\tBID OR[[br]]Beta-lactam\tCefuroxime\t500 mg\tPO\tBID[[br]]WITH/WO[[br]]Azithromycin\t500 mg\tPO\tOD OR[[br]]Clarithromycin\t500 mg\tPO\tBID OR[[br]]Doxycycline\t100 mg\tPO\tBID[[/table]]"
+          ],
+          "O": [
+            "Review in 48–72 h (visit or call).",
+            "Return for dyspnea, SpO2 <94%, confusion, persistent high fever or inability to take oral meds.",
+            "Smoking cessation; influenza and pneumococcal vaccines."
+          ],
+          "B": "Not applicable."
+        }
+      ],
+      "icd": [
+        "J18.9 — Pneumonia, unspecified",
+        "J15.9 — Bacterial pneumonia, unspecified",
+        "J13 — Pneumonia due to Streptococcus pneumoniae"
+      ],
+      "home": [
+        "Rest; drink fluids; small, frequent meals.",
+        "Sit up or use pillows if breathing is hard; take deep breaths and cough out phlegm every hour while awake.",
+        "No smoking, and keep away from smoke (cigarettes, wood or charcoal cooking).",
+        "Take every antibiotic dose on time.",
+        "Fast or hard breathing, chest pain, confusion or bluish lips → ER at once."
+      ],
+      "sx": {
+        "s": [
+          "Cough, sputum, fever, chills, breathlessness, pleuritic chest pain."
+        ],
+        "g": [
+          "Tachypnea, tachycardia, fever; low SpO2.",
+          "Crackles, bronchial breath sounds, dullness, increased tactile fremitus.",
+          "Severe: confusion, RR ≥30, SBP <90, cyanosis."
+        ],
+        "p": [
+          "Infants and children: fast breathing for age, chest indrawing, grunting, not feeding.",
+          "Older adults: confusion, falls or poor intake, often without fever."
         ]
       }
     }
