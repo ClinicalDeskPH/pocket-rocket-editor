@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "revision": "2026-12-18T04:19:34.035Z",
+  "revision": "2026-12-18T04:40:39.263Z",
   "changes": {
     "ml_insect": {
       "id": "ml_insect",
@@ -860,9 +860,7 @@
         "D": "Soft diet as tolerated; NPO if aspiration risk until swallow check.",
         "I": "Septic or hypotensive: see Sepsis. Dehydrated: PLR or PNSS 500 mL bolus, then 25–30 mL/kg/day until drinking. Euvolemic and drinking: heplock. Reassess daily.",
         "L": [
-          "CXR PA-lateral, CBC, SpO2; creatinine, glucose, electrolytes.",
-          "Moderate–high risk: 2 blood cultures, sputum Gram stain and culture, ABG if hypoxic.",
-          "Sputum Xpert if cough ≥2 weeks or cavity; influenza/COVID test if available."
+          "[[table]]CAP RISK | RECOMMENDED DX ;; Moderate Risk CAP | Chest Xray  PAL[[br]]CBC w/ differential counts[[br]]Sputum GS/CS[[br]]Blood CS ;; High Risk CAP | Chest Xray  PAL[[br]]CBC w/ differential counts[[br]]Sputum GS/CS[[br]]Blood CS[[br]]Legionella Urinary Antigen ;; Indications for Influenza RT PCR | Test during July- January[[br]]at least 60[[br]]Pregnant[[br]]Asthmatic[[br]]w/ comorbids[[/table]]"
         ],
         "M": [
           "Low risk: see the OPD tab.",
