@@ -1,6 +1,6 @@
 // Change the version whenever releasing new app files.
 const prefix='pocket-rocket-editor:'+self.registration.scope+':';
-const cacheName=prefix+'48';
+const cacheName=prefix+'49';
 const files=['index.html','manifest.webmanifest','icons/rocket-icon-192.png','icons/rocket-icon-512.png','icons/rocket-icon-maskable-512.png','icons/rocket-apple-touch-icon.png'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
