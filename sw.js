@@ -1,6 +1,6 @@
 // Change the version whenever releasing new app files.
 const prefix='pocket-rocket-editor:'+self.registration.scope+':';
-const cacheName=prefix+'56';
+const cacheName=prefix+'57';
 const files=['index.html','manifest.webmanifest','icons/rocket-icon-192.png','icons/rocket-icon-512.png','icons/rocket-icon-maskable-512.png','icons/rocket-apple-touch-icon.png',"poisoning-320-0.json", "poisoning-320-1.json", "poisoning-320-2.json", "poisoning-320-3.json", "poisoning-320-4.json", "poisoning-320-5.json", "poisoning-320-6.json", "poisoning-320-7.json", "poisoning-320-8.json", "poisoning-320-9.json"];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
